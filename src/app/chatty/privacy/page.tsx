@@ -10,7 +10,7 @@ export default function SonaPrivacy() {
   return (
     <PolicyLayout appName="Sona" slug="chatty" title="Privacy Policy">
       <p><strong>Effective Date:</strong> May 1, 2026</p>
-      <p><strong>Last Updated:</strong> October 30, 2026</p>
+      <p><strong>Last Updated:</strong> December 2, 2026</p>
 
       <p>
         Hey Wrist (&quot;we,&quot; &quot;us,&quot; or &quot;our&quot;) builds Sona &mdash; an
@@ -109,6 +109,14 @@ export default function SonaPrivacy() {
         personas optionally use the provider&apos;s curated web grounding
         to cite up-to-date facts; that grounding is provided by the same
         AI service and governed by the same enterprise terms.
+      </p>
+      <p>
+        <strong>Morning brief pictures.</strong>{" "}When you open a morning
+        brief, Sona loads each story&apos;s preview picture from the
+        article&apos;s own website, as a browser or a link preview would.
+        That website sees an ordinary web request from your device,
+        including its IP address. Nothing from your conversations is sent
+        with it.
       </p>
 
       <h2>3. Analytics &mdash; Mixpanel</h2>
@@ -216,6 +224,7 @@ export default function SonaPrivacy() {
         <li><strong>Our enterprise cloud AI provider</strong> &mdash; to generate AI responses (Section 2)</li>
         <li><strong>Mixpanel</strong> &mdash; for anonymous usage analytics and crash classifications; opt-out available (Section 3)</li>
         <li><strong>Apple</strong> &mdash; for in-app purchases and standard App Store telemetry (Section 5)</li>
+        <li><strong>News sites in your morning brief</strong> &mdash; only the ordinary web request that loads a story&apos;s preview picture (Section 2)</li>
       </ul>
 
       <h2>10. Your Rights and Controls</h2>
