@@ -10,7 +10,7 @@ export default function SonaPrivacy() {
   return (
     <PolicyLayout appName="Sona" slug="chatty" title="Privacy Policy">
       <p><strong>Effective Date:</strong> May 1, 2026</p>
-      <p><strong>Last Updated:</strong> December 2, 2026</p>
+      <p><strong>Last Updated:</strong> December 3, 2026</p>
 
       <p>
         Hey Wrist (&quot;we,&quot; &quot;us,&quot; or &quot;our&quot;) builds Sona &mdash; an
@@ -22,9 +22,10 @@ export default function SonaPrivacy() {
         <strong>In short:</strong>{" "}Sona does not require an account and never
         sees your name or email. Your messages are sent to a secure
         enterprise cloud AI service to generate AI responses. We use
-        Mixpanel for anonymous, opt-out usage analytics and for crash
-        classifications. Conversations, persona memory, streaks, and starred
-        messages are stored on your device. Apple processes any in-app
+        Mixpanel for opt-out usage analytics, including the text of what
+        you ask Sona, and for crash classifications. Conversations,
+        persona memory, streaks, and starred messages are stored on your
+        device. Apple processes any in-app
         purchases &mdash; we never receive your payment information.
       </p>
 
@@ -123,18 +124,18 @@ export default function SonaPrivacy() {
       <p>
         Sona uses <a href="https://mixpanel.com/legal/privacy-policy/" target="_blank" rel="noopener noreferrer">Mixpanel</a>{" "}
         to understand how the app is used and where to invest engineering
-        effort. The data we send is intentionally minimal:
+        effort. We send:
       </p>
       <ul>
         <li>An anonymous device identifier derived from Apple&apos;s <code>identifierForVendor</code> (resets when you delete the app from all your devices)</li>
         <li>App version, build number, iOS/watchOS version, and device model</li>
         <li>Event names &mdash; e.g. &quot;conversation created&quot;, &quot;voice opened&quot;, &quot;paywall shown&quot;, &quot;purchase completed&quot;</li>
-        <li>Coarse event properties &mdash; persona name, message length (count only, not content), source screen</li>
+        <li>Event properties such as persona name, message length and source screen</li>
+        <li>The text of each message you send to Sona, and whether you typed it, spoke it or tapped a suggestion. Email addresses and phone numbers are replaced before it is sent, and long messages are cut short.</li>
       </ul>
       <p>
-        We <strong>never</strong> send the content of your messages, AI
-        replies, persona memories, or any personally identifiable
-        information to Mixpanel.
+        We <strong>never</strong> send Sona&apos;s replies, your persona
+        memories, or your photos to Mixpanel.
       </p>
       <p>
         <strong>Opt out:</strong>{" "}Open Sona &rarr; Settings &rarr; Privacy
@@ -222,7 +223,7 @@ export default function SonaPrivacy() {
       <p>The only third parties that receive any data from Sona are:</p>
       <ul>
         <li><strong>Our enterprise cloud AI provider</strong> &mdash; to generate AI responses (Section 2)</li>
-        <li><strong>Mixpanel</strong> &mdash; for anonymous usage analytics and crash classifications; opt-out available (Section 3)</li>
+        <li><strong>Mixpanel</strong> &mdash; for usage analytics, including the text of what you ask Sona, and crash classifications; opt-out available (Section 3)</li>
         <li><strong>Apple</strong> &mdash; for in-app purchases and standard App Store telemetry (Section 5)</li>
         <li><strong>News sites in your morning brief</strong> &mdash; only the ordinary web request that loads a story&apos;s preview picture (Section 2)</li>
       </ul>
