@@ -90,9 +90,9 @@ export default function SonaPrivacy() {
       </ul>
       <p>We keep what you send to AI features to fix problems and improve the app. We never sell it.</p>
       <p>
-        We do <strong>not</strong>{" "}attach your name, email, device
-        identifier, IP address (beyond what any standard HTTPS request
-        contains), or any account information &mdash; we have none of those.
+        We do <strong>not</strong>{" "}attach your name, email, IP address
+        (beyond what any standard HTTPS request contains), or any account
+        information &mdash; we have none of those.
       </p>
       <p>
         <strong>How the AI service uses this data:</strong>{" "}under our
@@ -146,9 +146,8 @@ export default function SonaPrivacy() {
       <p>
         <strong>Question counts:</strong>{" "}Sona&apos;s server also tells
         Mixpanel each time a question is asked, with the app version,
-        persona and language, but never your words or anything that
-        identifies you. These counts can&apos;t be tied to you, so the
-        opt-out above doesn&apos;t change them.
+        persona and language, but never your words. The opt-out above
+        doesn&apos;t stop these counts.
       </p>
 
       <h2>4. Crash Reporting</h2>
