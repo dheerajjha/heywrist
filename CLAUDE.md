@@ -5,6 +5,13 @@ The website for the heywrist apps: a landing page per app, plus its privacy poli
 - **Layout:** each app lives at `src/app/<slug>/`, with `privacy/`, `terms/` and `support/` subpages using `src/app/components/PolicyLayout.tsx`.
   - Slugs are the apps' repository names, not their store names: `chatty` is Sona, `notes` is Dexter, `watery` is Quench (`next.config.ts` redirects `/quench/*` there).
   - Pass `slug` to PolicyLayout explicitly. Without it, links are derived from the display name, so a rename sends the breadcrumb and the Terms link to a 404.
+- **Live apps:** the homepage and each live app's landing page and header/footer are built from data, so an app's copy lives in one place.
+  - `src/data/appStore.ts` is a snapshot of each App Store record (name, version, genres, iPad and Watch support, store description), taken from Apple's lookup API and committed; nothing is fetched at build or request time. `src/data/apps.ts` holds the site copy written from it; `screenshots.ts` and `themes.ts` hold the images and colors.
+  - Copy describes the live version only, with no prices. Take data-handling claims only from the app's privacy page or store description.
+  - Pocketd is open source: its privacy policy and support live on GitHub, so it has no subpages here.
+  - Screenshots are imported from `src/assets/` so they are served from `/_next/`; the middleware rewrites everything else except `/icons/` on `<slug>.heywrist.com`, so a file in `public/` outside `icons/` breaks there.
+- **Retired apps** (`structured`, `autosleepy`, `betterchannels`, `chronofit`, `lumina`, `flappybody`, `pdf`) keep their routes and policy pages for old links. Their layouts use `components/RetiredApp.tsx`, which marks every page noindex.
+- **Search:** the root layout sets `canonical: "./"`, so every page names its own heywrist.com path as canonical, also when served from a subdomain. `src/app/robots.ts` and `src/app/sitemap.ts` list the homepage and the live apps' landing, support and privacy pages.
 - **Subdomains:** `src/middleware.ts` serves `<slug>.heywrist.com/<path>` from `/<slug>/<path>` for the apps listed in `subdomainApps`. tickd.heywrist.com is retired; Tickd's pages are at heywrist.com/tickd.
 - **Live store links:** App Store listings link to these pages in both forms, `heywrist.com/<slug>/privacy` and `<slug>.heywrist.com/privacy`, so renaming a slug or dropping a subdomain breaks a live store link.
   - The bare `/privacy` path redirects to a 404, so never link it.

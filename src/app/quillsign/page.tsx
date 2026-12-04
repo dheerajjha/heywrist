@@ -1,6 +1,12 @@
-import { redirect } from "next/navigation";
+import type { Metadata } from "next";
+import AppLanding from "../components/AppLanding";
+import { getApp } from "@/data/apps";
+import { appPageMetadata } from "@/lib/seo";
 
-export default function QuillSign() {
-  // Keep the shared policy breadcrumbs working without adding a marketing page.
-  redirect("/quillsign/support");
+const app = getApp("quillsign");
+
+export const metadata: Metadata = appPageMetadata(app);
+
+export default function QuillSignHome() {
+  return <AppLanding app={app} />;
 }
