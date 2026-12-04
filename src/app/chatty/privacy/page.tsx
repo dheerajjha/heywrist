@@ -10,7 +10,7 @@ export default function SonaPrivacy() {
   return (
     <PolicyLayout appName="Sona" slug="chatty" title="Privacy Policy">
       <p><strong>Effective Date:</strong> May 1, 2026</p>
-      <p><strong>Last Updated:</strong> December 3, 2026</p>
+      <p><strong>Last Updated:</strong> December 4, 2026</p>
 
       <p>
         Hey Wrist (&quot;we,&quot; &quot;us,&quot; or &quot;our&quot;) builds Sona &mdash; an
@@ -142,6 +142,13 @@ export default function SonaPrivacy() {
         &rarr; turn off &quot;Share anonymous usage&quot;. We will stop
         sending events immediately and Mixpanel will discard your existing
         anonymous profile.
+      </p>
+      <p>
+        <strong>Question counts:</strong>{" "}Sona&apos;s server also tells
+        Mixpanel each time a question is asked, with the app version,
+        persona and language, but never your words or anything that
+        identifies you. These counts can&apos;t be tied to you, so the
+        opt-out above doesn&apos;t change them.
       </p>
 
       <h2>4. Crash Reporting</h2>
