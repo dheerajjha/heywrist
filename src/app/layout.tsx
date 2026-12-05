@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import { Geist } from "next/font/google";
 import { SpeedInsights } from "@vercel/speed-insights/next";
 import { Analytics } from "@vercel/analytics/next";
-import PageTracker from "./components/PageTracker";
 import { SITE_URL } from "@/data/site";
 import { baseOpenGraph } from "@/lib/seo";
 import "./globals.css";
@@ -44,7 +43,6 @@ export default function RootLayout({
     <html lang="en" className={`${geistSans.variable} h-full antialiased`}>
       <body className="min-h-full flex flex-col bg-white text-gray-900">
         {children}
-        <PageTracker />
         <SpeedInsights />
         <Analytics />
       </body>

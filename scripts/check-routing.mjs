@@ -12,8 +12,8 @@
 // that 404s fails App Review guideline 3.1.2, and the listings link both
 // heywrist.com/<slug>/privacy and <slug>.heywrist.com/privacy.
 //
-// Sends only GET requests; /api/analytics/view is probed with GET, which the
-// route refuses (405) without writing anything.
+// Sends only GET requests; /api/waitlist is probed with GET, which the route
+// refuses (405) without writing anything.
 import { readFileSync, existsSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 import http from 'node:http';
@@ -61,7 +61,7 @@ for (const app of subdomainApps) {
   cases.push([host, `/${app}`, 308, '/']);
   cases.push([host, `/${app}/privacy`, 308, '/privacy']);
   cases.push([host, `/icons/${app}.png`, icons.has(`${app}.png`) ? 200 : 404]);
-  cases.push([host, '/api/analytics/view', 405]);
+  cases.push([host, '/api/waitlist', 405]);
 }
 cases.push(['heywrist.com', '/quench/privacy', 307, '/watery/privacy']);
 cases.push(['heywrist.com', '/privacy', 404]);
