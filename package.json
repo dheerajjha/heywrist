@@ -4,7 +4,9 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "build": "next build",
+    "build": "next build && node scripts/check-static-build.mjs",
+    "check:routing": "node scripts/check-routing.mjs",
+    "check:live": "node scripts/check-routing.mjs --live",
     "start": "next start",
     "lint": "eslint"
   },
