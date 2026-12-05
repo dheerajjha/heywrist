@@ -94,15 +94,11 @@ const sections: Section[] = [
     faqs: [
       {
         q: "Does Sona send my messages to a server?",
-        a: "Yes. Sona uses a secure enterprise cloud AI service to generate AI responses. Your message text \u2014 plus any image you attach, recent context from the same conversation, the persona\u2019s system prompt, and any facts you saved as Memory \u2014 is sent to our cloud AI provider over HTTPS so the AI can respond. We do not attach your name, email, or device identifier (we don\u2019t have any of those). Under our provider\u2019s enterprise terms, your prompts are not used to train AI models, and retention is limited to 30 days for abuse monitoring. See the Privacy Policy for the full breakdown.",
+        a: "Yes. Sona uses a secure enterprise cloud AI service to generate AI responses. Your message text \u2014 plus any image you attach, recent context from the same conversation, the persona\u2019s system prompt, and any facts you saved as Memory \u2014 is sent to our cloud AI provider over HTTPS so the AI can respond. We do not attach your name or email (we don\u2019t have either). Under our provider\u2019s enterprise terms, your prompts are not used to train AI models, and retention is limited to 30 days for abuse monitoring. See the Privacy Policy for the full breakdown.",
       },
       {
         q: "Where are my conversations stored?",
-        a: "Conversations, persona memory, streaks, and starred messages are stored only on your device, in the app\u2019s sandboxed storage. They are not uploaded to a server we operate. WatchConnectivity syncs them between your iPhone and Apple Watch using a direct, encrypted, device-to-device channel.",
-      },
-      {
-        q: "Can I opt out of analytics?",
-        a: "Yes. Open Sona \u2192 Settings \u2192 Privacy \u2192 turn off \u201cShare anonymous usage.\u201d This stops Sona from sending events to Mixpanel. We never send the content of your messages or AI replies \u2014 only event names like \u201cconversation created\u201d and coarse properties like persona name.",
+        a: "Conversations, persona memory, streaks, and starred messages are stored on your device, in the app\u2019s sandboxed storage. WatchConnectivity syncs them between your iPhone and Apple Watch using a direct, encrypted, device-to-device channel.",
       },
       {
         q: "How do I delete all my data?",

@@ -10,7 +10,7 @@ export default function SonaPrivacy() {
   return (
     <PolicyLayout appName="Sona" slug="chatty" title="Privacy Policy">
       <p><strong>Effective Date:</strong> May 1, 2026</p>
-      <p><strong>Last Updated:</strong> December 4, 2026</p>
+      <p><strong>Last Updated:</strong> December 5, 2026</p>
 
       <p>
         Hey Wrist (&quot;we,&quot; &quot;us,&quot; or &quot;our&quot;) builds Sona &mdash; an
@@ -22,7 +22,7 @@ export default function SonaPrivacy() {
         <strong>In short:</strong>{" "}Sona does not require an account and never
         sees your name or email. Your messages are sent to a secure
         enterprise cloud AI service to generate AI responses. We use
-        Mixpanel for opt-out usage analytics, including the text of what
+        Mixpanel for usage analytics, including the text of what
         you ask Sona, and for crash classifications. Conversations,
         persona memory, streaks, and starred messages are stored on your
         device. Apple processes any in-app
@@ -138,16 +138,9 @@ export default function SonaPrivacy() {
         memories, or your photos to Mixpanel.
       </p>
       <p>
-        <strong>Opt out:</strong>{" "}Open Sona &rarr; Settings &rarr; Privacy
-        &rarr; turn off &quot;Share anonymous usage&quot;. We will stop
-        sending events immediately and Mixpanel will discard your existing
-        anonymous profile.
-      </p>
-      <p>
         <strong>Question counts:</strong>{" "}Sona&apos;s server also tells
         Mixpanel each time a question is asked, with the app version,
-        persona and language, but never your words. The opt-out above
-        doesn&apos;t stop these counts.
+        persona and language, but never your words.
       </p>
 
       <h2>4. Crash Reporting</h2>
@@ -229,7 +222,7 @@ export default function SonaPrivacy() {
       <p>The only third parties that receive any data from Sona are:</p>
       <ul>
         <li><strong>Our enterprise cloud AI provider</strong> &mdash; to generate AI responses (Section 2)</li>
-        <li><strong>Mixpanel</strong> &mdash; for usage analytics, including the text of what you ask Sona, and crash classifications; opt-out available (Section 3)</li>
+        <li><strong>Mixpanel</strong> &mdash; for usage analytics, including the text of what you ask Sona, and crash classifications</li>
         <li><strong>Apple</strong> &mdash; for in-app purchases and standard App Store telemetry (Section 5)</li>
         <li><strong>News sites in your morning brief</strong> &mdash; only the ordinary web request that loads a story&apos;s preview picture (Section 2)</li>
       </ul>
@@ -238,7 +231,6 @@ export default function SonaPrivacy() {
       <ul>
         <li><strong>Delete a single conversation:</strong> swipe left on the conversation list.</li>
         <li><strong>Delete everything on this device:</strong> Settings &rarr; Data &rarr; &quot;Delete all local data&quot;. This wipes conversations, memory, streaks, and starred messages on the iPhone and pushes a wipe to the paired Apple Watch.</li>
-        <li><strong>Stop analytics:</strong> Settings &rarr; Privacy &rarr; turn off &quot;Share anonymous usage&quot;.</li>
         <li><strong>Cancel Sona Pro:</strong> iOS Settings &rarr; your Apple ID &rarr; Subscriptions &rarr; Sona &rarr; Cancel.</li>
         <li><strong>Revoke permissions:</strong> iOS Settings &rarr; Sona &rarr; toggle off Microphone, Camera, Photos, or Notifications.</li>
         <li><strong>Delete the app:</strong> uninstalling Sona deletes all on-device data permanently.</li>
