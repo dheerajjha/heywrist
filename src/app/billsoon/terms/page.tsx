@@ -10,6 +10,7 @@ export default function BillsoonTerms() {
   return (
     <PolicyLayout appName="Billsoon" slug="billsoon" title="Terms of Use">
       <p><strong>Effective date:</strong> 18 September 2026</p>
+      <p><strong>Last updated:</strong> 13 December 2026</p>
 
       <h2>1. The agreement that governs purchases</h2>
       <p>
@@ -41,10 +42,11 @@ export default function BillsoonTerms() {
         actually charged remains between you and the merchant.
       </p>
       <p>
-        Prices and cancellation links in the built-in service catalogue are convenience defaults that
-        were accurate when the list was compiled. They are starting points for the editor, not quoted
-        prices, and every one of them is editable. Service names in the catalogue are the trademarks
-        of their owners and appear only so you can label your own entries.
+        Cancellation links in the built-in service catalogue are convenience defaults that were
+        accurate when the list was compiled, and a service can move its page at any time. The
+        catalogue does not fill in prices: every subscription amount in Billsoon is one you entered
+        or imported. Service names in the catalogue are the trademarks of their owners and appear
+        only so you can label your own entries.
       </p>
 
       <h2>4. Subscriptions and the one-time purchase</h2>
@@ -73,7 +75,8 @@ export default function BillsoonTerms() {
       <h2>6. Your data</h2>
       <p>
         You own what you enter. Billsoon keeps it on your device, and in your own iCloud database if
-        you switch sync on. You can export it as CSV at any time and delete all of it from Settings.
+        you switch sync on. With Billsoon Pro you can export it as CSV at any time, and you can
+        delete all of it from Settings.
         What we collect is set out in the{" "}
         <a href="/billsoon/privacy">Privacy Policy</a>.
       </p>

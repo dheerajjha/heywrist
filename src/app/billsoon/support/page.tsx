@@ -29,17 +29,18 @@ export default function BillsoonSupport() {
       <FAQ q="How do I add a subscription?">
         <p>
           Tap <strong>+</strong> on the Upcoming screen. Search the built-in catalogue &mdash; it
-          knows about three hundred or so services and fills in the category, colour and a typical
-          price &mdash; then check the next charge date and tap Save. If the service is not listed,
-          tap <strong>Type your own</strong> and enter a name, a price and a date.
+          knows about three hundred or so services and fills in the name, category, colour and
+          billing cycle &mdash; then enter what you pay, check the next charge date and tap Save. If
+          the service is not listed, tap <strong>Type your own</strong> and enter a name, a price
+          and a date.
         </p>
       </FAQ>
 
-      <FAQ q="The catalogue price is wrong for my plan.">
+      <FAQ q="Why does the catalogue not fill in the price?">
         <p>
-          It will be, often. Those prices are list prices from when the catalogue was compiled and
-          they are only there so the field is not empty. Overwrite the amount with what you actually
-          pay; Billsoon uses your number everywhere.
+          Because the same service costs different amounts in different countries and on different
+          plans, so a list price would often be wrong. Enter what you actually pay; Billsoon uses
+          your number everywhere.
         </p>
       </FAQ>
 
@@ -135,11 +136,10 @@ export default function BillsoonSupport() {
 
       <FAQ q="What does the free version include?">
         <p>
-          Up to five active subscriptions, reminders, the Lock Screen widget, the Watch app, the
-          Upcoming timeline and the monthly total. Pro removes the five-subscription limit and adds
-          every widget including the interactive one and StandBy, the free-trial Live Activity,
-          Insights, multi-currency conversion, iCloud sync, CSV export and import, and custom
-          categories.
+          Up to five active subscriptions, reminders, the Watch app, the Upcoming timeline and the
+          monthly total. Pro removes the five-subscription limit and adds every widget, including
+          the Lock Screen, interactive and StandBy ones, the Watch complications, the free-trial Live
+          Activity, Insights, multi-currency conversion, iCloud sync, and CSV export and import.
         </p>
       </FAQ>
 
@@ -177,7 +177,7 @@ export default function BillsoonSupport() {
       <FAQ q="How do I move my list to a new phone?">
         <p>
           Turn on iCloud sync (Pro) on both devices while signed in to the same Apple Account, or
-          export a CSV from the old phone and import it on the new one.
+          export a CSV from the old phone and import it on the new one (also Pro).
         </p>
       </FAQ>
 
