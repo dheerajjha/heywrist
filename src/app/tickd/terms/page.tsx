@@ -10,7 +10,7 @@ export default function TickdTerms() {
   return (
     <PolicyLayout appName="Tickd" slug="tickd" title="Terms & Conditions">
       <p><strong>Effective Date:</strong> June 8, 2026</p>
-      <p><strong>Last Updated:</strong> June 8, 2026</p>
+      <p><strong>Last Updated:</strong> December 13, 2026</p>
 
       <p>
         These Terms &amp; Conditions (&quot;Terms&quot;) govern your use of the Tickd
@@ -23,7 +23,8 @@ export default function TickdTerms() {
       <p>
         Tickd is a calm daily planner and to-do application for iPhone and Apple
         Watch. Features include a natural-language AI planner, a single-timeline
-        day view, a Later inbox, daily anchors, gentle streaks, and iCloud sync.
+        day view, a Later inbox, daily anchors, gentle streaks, and sync across
+        your devices.
       </p>
 
       <h2>2. Eligibility</h2>
@@ -47,12 +48,13 @@ export default function TickdTerms() {
       <h2>4. Your Content</h2>
       <p>
         All tasks, schedules, and other content you create are your property.
-        They are stored on your device and in your private iCloud account. You
-        retain all rights to your content, and we do not claim ownership of it.
+        They are stored on your device and on our servers so they can sync
+        across your devices. You retain all rights to your content, and we do
+        not claim ownership of it.
       </p>
       <p>
         You are responsible for backing up your data. We are not liable for data
-        loss due to device failure, iCloud issues, or app uninstallation.
+        loss due to device failure, sync issues, or app uninstallation.
       </p>
 
       <h2>5. In-App Purchases &amp; Subscriptions</h2>
@@ -98,7 +100,7 @@ export default function TickdTerms() {
         To the maximum extent permitted by law, Hey Wrist shall not be liable for
         any indirect, incidental, special, consequential, or punitive damages
         arising from your use of the App, including loss of tasks or schedules,
-        inaccurate AI plans, missed reminders, or iCloud sync failures.
+        inaccurate AI plans, missed reminders, or sync failures.
       </p>
 
       <h2>10. Termination</h2>

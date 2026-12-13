@@ -361,9 +361,9 @@ export const LIVE_APPS: readonly LiveApp[] = [
       purchase: ANY_PURCHASE,
     },
     privacy: [
-      "No sign-up.",
-      "When you use the AI planner, the text of your request is sent to a cloud AI service to build your schedule.",
-      "Tickd uses Mixpanel for opt-out usage analytics and never sends it your tasks, your schedule or your planner text.",
+      "No sign-up. Your tasks sync across your devices through Tickd's own server.",
+      "When you use the AI planner, your request, today's tasks and your Later list are sent to a cloud AI service to build your schedule.",
+      "Tickd uses Mixpanel for usage analytics and crash reports, and never sends it the text of your tasks or your AI planner conversations.",
     ],
     links: { privacy: "/tickd/privacy", terms: "/tickd/terms", support: "/tickd/support" },
     theme: themes.tickd,

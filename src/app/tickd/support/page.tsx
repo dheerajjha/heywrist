@@ -13,11 +13,11 @@ const faqs = [
   },
   {
     q: "Do I need an account to use Tickd?",
-    a: "No. Tickd works with no sign-up. Your tasks and schedule live on your device and sync across your Apple devices through your private iCloud account.",
+    a: "No. Tickd works with no sign-up: it creates an account for you automatically, without your name or email, and your tasks sync across your devices through our server. Your Apple devices share that account through iCloud Keychain, so sign in to the same Apple Account with iCloud Keychain turned on. If you like, you can add an email and password in Settings \u2192 Create an account.",
   },
   {
     q: "Does Tickd sync between my iPhone and Apple Watch?",
-    a: "Yes. Tickd uses iCloud (CloudKit) and WatchConnectivity so today\u2019s plan stays in sync across your iPhone and Apple Watch. Make sure you\u2019re signed in to the same Apple ID and iCloud Drive is enabled.",
+    a: "Yes. Your iPhone sends today\u2019s plan to your Apple Watch directly over WatchConnectivity, and changes you make on the watch are sent back to your iPhone. Ask Tickd on the watch sends your request through your iPhone.",
   },
   {
     q: "What is the Later inbox?",
@@ -29,7 +29,7 @@ const faqs = [
   },
   {
     q: "Is the microphone always listening?",
-    a: "No. The microphone is only used when you explicitly tap the mic button in the AI planner to speak a request. Speech is transcribed on-device using Apple\u2019s speech framework. You can also skip the mic entirely and type instead.",
+    a: "No. The microphone is only used when you explicitly tap the mic button in the AI planner to speak a request. Speech is transcribed by Apple\u2019s speech recognition, which may run on your device or on Apple\u2019s servers; Tickd doesn\u2019t keep the audio. You can also skip the mic entirely and type instead.",
   },
   {
     q: "What does Tickd Pro include, and how do I manage it?",
