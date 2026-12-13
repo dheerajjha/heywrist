@@ -297,10 +297,10 @@ export const LIVE_APPS: readonly LiveApp[] = [
       purchase: "Monthly and annual subscriptions, or a one-time lifetime purchase that includes Family Sharing.",
     },
     privacy: [
-      "Cloud AI is off until you turn it on.",
+      "Cloud AI is off until you turn it on, and we keep what you send to it.",
       "No sign-up to start. Add an email to use your notes on another device.",
       "Notes and tasks are stored on Dexter's servers so they can sync.",
-      "Mixpanel receives anonymous usage events, with no note or task content.",
+      "Mixpanel receives usage events and crash reports tied to a device ID, with no note or task content.",
     ],
     links: { privacy: "/notes/privacy", terms: "/notes/terms", support: "/notes/support" },
     theme: themes.dexter,

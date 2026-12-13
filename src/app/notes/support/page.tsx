@@ -9,15 +9,11 @@ export const metadata: Metadata = {
 const faqs = [
   {
     q: "How does AI auto-categorization work?",
-    a: "When you create or edit a note, AI analyzes the content and suggests a category (work, personal, finance, ideas, learning, health, shopping, travel) and relevant tags. You can accept, modify, or ignore the suggestions.",
+    a: "Organize Inbox sorts the notes in your Inbox into a category (work, personal, finance, ideas, learning, health, shopping, travel or general). With Notes Pro and cloud AI turned on, each note\u2019s title and text go to our AI service, which picks the category and suggests tags; otherwise the category is chosen on your device. You can change a note\u2019s category at any time.",
   },
   {
     q: "How do I use voice recording?",
-    a: "Tap the microphone button to start recording. You\u2019ll see a live waveform visualization. When done, the recording is automatically transcribed using Apple Speech, then AI cleans up filler words and fixes grammar.",
-  },
-  {
-    q: "How does Gmail integration work?",
-    a: "Go to the Inbox tab and sign in with your Google account via OAuth2. Dexter Notes fetches your unread/starred emails, provides AI-powered summaries, and lets you process them into notes and tasks. You can reply to emails directly from the app.",
+    a: "Tap the microphone button to start recording. You\u2019ll see a live waveform visualization. When done, the recording is automatically transcribed using Apple Speech. With Notes Pro and cloud AI turned on, AI then cleans up filler words and fixes grammar (Settings \u2192 Intelligence \u2192 AI-enhance transcriptions).",
   },
   {
     q: "What can I do with Ask AI?",
@@ -29,11 +25,11 @@ const faqs = [
   },
   {
     q: "Does Dexter Notes sync across devices?",
-    a: "Yes. Dexter Notes uses SwiftData with CloudKit for seamless sync across your iPhone and Apple Watch. All data syncs through your personal iCloud account.",
+    a: "Yes. Your notes, tasks, folders, tags, people and transcripts sync through our own server, starting with an anonymous account the first time you open the app. To use the same library on another device, add an email address and password in Settings \u2192 Sync & Account. Your Apple Watch syncs with your iPhone via WatchConnectivity. Voice recordings themselves are not uploaded to our server; a recording made on Apple Watch is copied to your iPhone.",
   },
   {
     q: "What AI service does Dexter Notes use?",
-    a: "Dexter Notes uses a secure enterprise cloud AI service, accessed through our own proxy, for AI features like Ask AI, categorization, and email processing. Cloud AI features are opt-in \u2014 the app asks for your explicit permission the first time you invoke an AI feature, and you can revoke it any time in Settings \u2192 AI & Intelligence. A heuristic fallback engine handles supported requests locally when the AI service is unavailable or you have declined cloud AI.",
+    a: "Dexter Notes uses a secure enterprise cloud AI service (Microsoft Azure OpenAI Service), accessed through our own proxy, for AI features like Ask AI, AI Creations, voice note titles, transcript clean-up and inbox organizing. Cloud AI features are opt-in \u2014 the app asks for your explicit permission the first time you invoke an AI feature, and you can revoke it any time in Settings \u2192 Intelligence. We keep what you send to AI features and the replies; the Privacy Policy has the details. A heuristic fallback engine handles supported requests locally when the AI service is unavailable or you have declined cloud AI.",
   },
 ];
 

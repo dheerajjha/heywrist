@@ -10,7 +10,7 @@ export default function NotesPrivacy() {
   return (
     <PolicyLayout appName="Dexter Notes" slug="notes" title="Privacy Policy">
       <p><strong>Effective Date:</strong> April 1, 2026</p>
-      <p><strong>Last Updated:</strong> October 30, 2026</p>
+      <p><strong>Last Updated:</strong> December 13, 2026</p>
 
       <p>
         Hey Wrist (&quot;we,&quot; &quot;us,&quot; or &quot;our&quot;) built Dexter Notes as an AI-powered
@@ -19,10 +19,12 @@ export default function NotesPrivacy() {
         is processed, and what rights you have regarding your data.
       </p>
       <p>
-        <strong>In short:</strong> Your notes sync via your private iCloud
-        account. AI features use a secure cloud service. Gmail access is
-        read-only and revocable at any time. Dexter Notes
-        complies with the Google API Services User Data Policy.
+        <strong>In short:</strong> Your notes, tasks, and transcripts sync
+        through our own server, starting with an anonymous account the first
+        time you open the app. Your voice recordings are never uploaded to our
+        server. Cloud AI features are off until you turn them on, and we keep
+        what you send to them. Mixpanel receives usage events and crash reports
+        tied to a device ID, but not the text of your notes or tasks.
       </p>
 
       <h2>1. Information We Access</h2>
@@ -30,129 +32,108 @@ export default function NotesPrivacy() {
       <h3>1.1 Microphone &amp; Speech Recognition</h3>
       <p>
         Dexter Notes may request microphone access for voice note recording on iPhone
-        and Apple Watch. Voice recordings are stored locally on your device.
-        Transcription is performed on-device using Apple&apos;s speech recognition
-        framework — no audio data is sent to external servers for transcription.
+        and Apple Watch. Voice recordings are stored locally on your device, and
+        a recording made on Apple Watch is copied to your iPhone. Audio is never
+        sent to our server or our AI service. Transcription uses Apple&apos;s
+        speech recognition framework, which may send the audio to Apple to
+        process it. The transcript syncs to our server with its note.
       </p>
 
-      <h3>1.2 Gmail Integration (Optional)</h3>
+      <h3>1.2 Sync and Your Account</h3>
       <p>
-        If you choose to connect your Gmail account, Dexter Notes accesses your email
-        via Google OAuth 2.0 with <strong>read-only</strong> permissions. We
-        request only the minimum scopes necessary:
-      </p>
-      <ul>
-        <li><strong>gmail.readonly</strong> — to fetch and display email summaries</li>
-      </ul>
-      <p>
-        Email data is fetched directly from Google&apos;s servers to your device.
-        Email content may be sent to our AI service for summarization and task
-        extraction.
-      </p>
-      <p>
-        You can disconnect your Gmail account at any time from within the app
-        or by revoking access from your{" "}
-        <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener noreferrer">
-          Google Account permissions
-        </a>.
+        Dexter Notes syncs your notes, tasks, folders, tags, people, and
+        transcripts through our own server so they can reach your other
+        devices. Until you sign in, they belong to an anonymous account
+        identified by a random ID kept on your device. To use the same library
+        on another device, add an email address and password in Settings
+        &rarr; Sync &amp; Account. Section 9 lists what the server holds.
       </p>
 
-      <h3>1.3 Contacts (Optional)</h3>
+      <h3>1.3 People</h3>
       <p>
-        Dexter Notes may request access to your device contacts for the People/CRM
-        feature. Contact data is used locally to link notes and tasks to people.
-        Contact information is stored in your private iCloud container and is
-        not transmitted to external servers.
+        The People feature keeps the names and email addresses you enter and
+        links them to your notes and tasks. They sync to our server with the
+        rest of your library. Dexter Notes does not read your device contacts.
       </p>
 
-      <h3>1.4 Calendar (Optional)</h3>
-      <p>
-        Dexter Notes may request access to your calendar for event-related task
-        creation. Calendar data is read locally and is not transmitted
-        externally.
-      </p>
-
-      <h3>1.5 iCloud Sync (CloudKit)</h3>
-      <p>
-        Dexter Notes uses Apple&apos;s CloudKit (via SwiftData) to sync your notes, tasks,
-        folders, and tags across your Apple devices. This data is stored in
-        your <strong>private iCloud container</strong> and is accessible only
-        to you through your Apple ID. We do not have access to your iCloud
-        data.
-      </p>
-
-      <h3>1.6 Notifications</h3>
+      <h3>1.4 Notifications</h3>
       <p>
         Dexter Notes may request permission to send local notifications for task
         reminders and due dates. Notifications are scheduled on-device and
         do not involve external servers.
       </p>
 
-      <h3>1.7 Information We Do NOT Collect</h3>
+      <h3>1.5 Information We Do NOT Collect</h3>
       <p>Dexter Notes does not collect or request:</p>
       <ul>
-        <li>Your name or email address (beyond optional Gmail OAuth)</li>
+        <li>Your name (an account needs only an email address and a password)</li>
         <li>Device location (GPS or Location Services)</li>
+        <li>Your device contacts or calendar</li>
         <li>Photos or camera access</li>
         <li>Health or fitness data</li>
-        <li>Device identifiers for tracking purposes</li>
+        <li>Your advertising identifier (IDFA)</li>
         <li>Browsing history or usage data outside the app</li>
       </ul>
 
       <h2>2. AI Processing</h2>
       <p>
-        Dexter Notes uses a secure enterprise cloud AI service, accessed through
-        our own proxy, for AI features including:
+        Dexter Notes uses a secure enterprise cloud AI service (Microsoft Azure
+        OpenAI Service), accessed through our own proxy, for AI features
+        including:
       </p>
       <ul>
-        <li><strong>Auto-categorization</strong> of notes and tasks</li>
-        <li><strong>Summarization</strong> of notes and emails</li>
-        <li><strong>Ask AI chat</strong> for natural language queries</li>
-        <li><strong>Smart task extraction</strong> from notes and emails</li>
-        <li><strong>Priority suggestions</strong> based on content analysis</li>
+        <li><strong>Ask AI chat</strong> — your question, plus the titles and first 300 characters of your 15 most recently edited notes and your 15 newest tasks</li>
+        <li><strong>AI Creations</strong> — the note you choose, and any instructions you add, turned into a summary, to-do list, email, meeting notes, and more</li>
+        <li><strong>Voice note titles</strong> — the first 500 characters of the transcript</li>
+        <li><strong>Transcript clean-up</strong> (Notes Pro) — the full transcript</li>
+        <li><strong>Inbox organizing</strong> (Notes Pro) — the title and text of each Inbox note, to choose a category and tags</li>
       </ul>
       <p>
         Cloud AI features are <strong>opt-in</strong>. The first time you invoke
         an AI feature, the app shows an in-app disclosure and asks for your
         explicit permission before any content leaves your device. You can
-        revoke this permission at any time in Settings → AI &amp; Intelligence.
+        revoke this permission at any time in Settings → Intelligence.
       </p>
       <p>
         Text sent to the AI service is processed and returned over HTTPS. It is
         not used for model training.
       </p>
-      <p>We keep what you send to AI features to fix problems and improve the app. We never sell it.</p>
+      <p>We keep what you send to AI features, and the replies, to fix problems and improve the app. We never sell it.</p>
       <p>
         When the AI service is unavailable or you have declined cloud AI,
         a heuristic on-device fallback engine handles supported requests locally.
       </p>
 
       <h2>3. Data Stored on Your Device</h2>
-      <p>Dexter Notes stores the following data locally (synced via iCloud):</p>
+      <p>
+        Dexter Notes stores the following data locally. Everything except voice
+        recordings and app preferences also syncs to our server (Section 1.2):
+      </p>
       <ul>
         <li><strong>Notes</strong> — text, voice recordings, transcriptions</li>
         <li><strong>Tasks</strong> — title, due date, priority, completion status</li>
         <li><strong>Folders &amp; tags</strong> — organizational structure</li>
-        <li><strong>People/CRM data</strong> — linked contacts, interaction history</li>
+        <li><strong>People/CRM data</strong> — names and email addresses you add, linked notes, interaction history</li>
         <li><strong>App preferences</strong> — theme, notification settings, AI preferences</li>
       </ul>
 
       <h2>4. Data Sharing</h2>
       <p>
-        We do not sell, rent, or trade your data. We do not disclose your notes,
-        tasks, or email content to any third party beyond what is necessary for
-        AI processing as described above. The only other service that receives
-        anything is Mixpanel, which gets anonymous usage events and no content of
-        any kind &mdash; see Section 5.
+        We do not sell, rent, or trade your data. We do not disclose your notes
+        or tasks to any third party beyond what is necessary to host our server
+        and for AI processing as described above. Mixpanel receives usage events
+        and crash reports, but not the text of your notes or tasks &mdash; see
+        Section 5.
       </p>
 
       <h2>5. Third-Party Services</h2>
       <p>Dexter Notes integrates with the following services:</p>
       <ul>
-        <li><strong>Enterprise cloud AI service</strong> — for AI-powered features (text processing, no model training on your content)</li>
-        <li><strong>Mixpanel</strong> — for anonymous product-usage events (which screens you open, which features you use) and crash classifications. No note content, task content, or email content is sent to Mixpanel.</li>
-        <li><strong>Google Gmail API</strong> — for optional email integration (read-only, user-authorized via OAuth 2.0)</li>
-        <li><strong>Apple CloudKit</strong> — for iCloud sync (your private container)</li>
+        <li><strong>Microsoft Azure OpenAI Service</strong> — for AI-powered features (text processing, no model training on your content), reached through our own proxy, which runs on Cloudflare and keeps the record described in Section 2</li>
+        <li><strong>Google Cloud</strong> — hosts our own server, which stores and syncs your library (Section 1.2)</li>
+        <li><strong>Mixpanel</strong> — for product-usage events (which screens you open, which features you use, your plan, and purchases and trials with the product and price) and crash reports. Events are tied to a pseudonymous ID for your device, which is not your name, email, or account, and carry device details such as model, iOS version, language, and display settings. They include counts and lengths (such as how many characters a search had) and labels derived from your notes (such as a note&apos;s category), but never the text of your notes, tasks, searches, transcripts, or AI requests and replies. Crash reports include the crash type, the app build and iOS version, and up to ten code addresses from the crashed thread&apos;s stack trace; we also send how long the app froze when it hangs and a daily count of the ways the app closed. Mixpanel also estimates your approximate location (city, region, and country) from your IP address.</li>
+        <li><strong>Our update service</strong> — when you open the app, it receives the app version and build, your iOS version and language, and a random number from 0 to 99, and tells the app whether an update is needed</li>
+        <li><strong>Apple</strong> — handles purchases and speech recognition, and keeps a small marker in your iCloud Keychain so the app can tell a reinstall from a new install</li>
       </ul>
       <p>Dexter Notes does not include any:</p>
       <ul>
@@ -163,72 +144,66 @@ export default function NotesPrivacy() {
       <h2>6. Apple Watch Integration</h2>
       <p>
         Dexter Notes&apos; Apple Watch app allows you to create quick notes, view tasks,
-        and record voice memos from your wrist. Watch data syncs via iCloud or
-        WatchConnectivity — no data passes through external servers.
+        and record voice memos from your wrist. The Watch app never contacts
+        our server itself: it sends what you capture to your iPhone over
+        WatchConnectivity, and your iPhone then syncs it like any other note.
       </p>
 
       <h2>7. Data Retention &amp; Deletion</h2>
-      <p>You are in full control of your data:</p>
+      <p>You can manage your data:</p>
       <ul>
         <li>Delete individual notes, tasks, or voice recordings from within the app</li>
-        <li>Disconnect Gmail at any time (revoke from Google Account settings)</li>
-        <li>Revoke contacts, calendar, or microphone permissions from iOS Settings</li>
-        <li>Disable iCloud sync to keep data local only</li>
-        <li>Delete all app data by uninstalling the app</li>
+        <li>Delete your account, and everything our server holds for it, in Settings → Sync &amp; Account → Delete Account</li>
+        <li>Turn off cloud AI in Settings → Intelligence</li>
+        <li>Revoke microphone, speech recognition, or notification permissions from iOS Settings</li>
       </ul>
       <p>
-        When you uninstall Dexter Notes, all locally stored data is permanently
-        removed. iCloud data can be removed from Settings → [your name] →
-        iCloud → Manage Storage.
+        When you delete a single note, task, or recording, it disappears from
+        your devices, but our server keeps a deleted copy until you delete your
+        account. Uninstalling Dexter Notes removes your library from the device
+        but not from our server, so delete your account first if you want that
+        copy gone. AI request records and Mixpanel events are not tied to your
+        account, so deleting your account does not remove them.
       </p>
 
-      <h2>8. Google API Services Disclosure</h2>
-      <p>
-        Dexter Notes&apos; use and transfer of information received from Google APIs
-        adheres to the{" "}
-        <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener noreferrer">
-          Google API Services User Data Policy
-        </a>, including the Limited Use requirements. We only use Gmail data
-        to provide email integration features within the app.
-      </p>
-
-      <h2>9. Children&apos;s Privacy</h2>
+      <h2>8. Children&apos;s Privacy</h2>
       <p>
         Dexter Notes is not directed at children under the age of 13. We do not
         knowingly collect personal information from children.
       </p>
 
-      <h2>10. International Users</h2>
+      <h2>9. International Users</h2>
       <p>
-        Your notes and tasks are stored on your device and in your private
-        iCloud account.{" "}
+        Your notes and tasks are stored on your device{" "}
         <strong>
-          If you create an account and turn on sync, they are also stored on our
-          own server (notesapi.heywrist.com, United States)
+          and, from the first time you open the app, on our own server (hosted
+          on Google Cloud in the United States)
         </strong>{" "}
-        so they can reach your other devices. What that server holds for a
-        signed-in user: note titles and bodies, AI summaries, task titles and
-        dates, folder and tag names, the name and email address of any contact
-        you link to a note, the text of any recording transcriptions, and the
-        email address of the account itself. It is sent over HTTPS. You can
-        delete it at any time from Settings &rarr; Account, and deleting your
-        account removes it. <strong>Without an account, nothing is sent to our
-        server.</strong>
+        so they can reach your other devices. What that server holds: note
+        titles and bodies, categories, AI summaries, task titles and dates,
+        folder and tag names, the names and email addresses you add in People,
+        the text of any recording transcriptions, the email address of your
+        account and a hashed form of its password if you create one, and the
+        random ID of an anonymous account. It is sent over HTTPS. You can
+        delete it at any time from Settings &rarr; Sync &amp; Account, and
+        deleting your account removes it. <strong>Your voice recordings are
+        never sent to our server.</strong>
       </p>
       <p>
         When you have opted into cloud AI features, AI processing requests are
-        sent over HTTPS to our cloud AI provider&apos;s servers (US-based). No
-        personal identifiers are included in AI requests.
+        sent over HTTPS to our cloud AI provider&apos;s servers (US-based). AI
+        requests carry no account ID or device ID. Mixpanel also processes data
+        in the United States.
       </p>
 
-      <h2>11. Changes to This Policy</h2>
+      <h2>10. Changes to This Policy</h2>
       <p>
         We may update this Privacy Policy from time to time. Changes will be
         posted on this page with an updated effective date. Continued use of
         Dexter Notes after changes constitutes acceptance.
       </p>
 
-      <h2>12. Contact Us</h2>
+      <h2>11. Contact Us</h2>
       <p>Questions about this Privacy Policy? Contact us at:</p>
       <p>
         <strong>Email:</strong>{" "}
