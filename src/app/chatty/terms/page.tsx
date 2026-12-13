@@ -10,7 +10,7 @@ export default function SonaTerms() {
   return (
     <PolicyLayout appName="Sona" slug="chatty" title="Terms & Conditions">
       <p><strong>Effective Date:</strong> May 1, 2026</p>
-      <p><strong>Last Updated:</strong> December 5, 2026</p>
+      <p><strong>Last Updated:</strong> December 13, 2026</p>
 
       <p>
         These Terms &amp; Conditions (&quot;Terms&quot;) govern your use of
@@ -205,8 +205,12 @@ export default function SonaTerms() {
         submit to Sona (&quot;Your Content&quot;). By submitting Your
         Content you grant Hey Wrist a limited, non-exclusive,
         royalty-free, worldwide license to transmit Your Content to our
-        cloud AI provider for the sole purpose of generating an AI
-        response and returning it to you.
+        cloud AI provider to generate an AI response and return it to
+        you, and to store and analyse Your Content as described in our{" "}
+        <a href="/chatty/privacy">Privacy Policy</a>: our server keeps
+        the text you send and the replies, and the text of what you ask
+        goes to our analytics provider, so we can fix problems and
+        improve the App.
       </p>
       <p>
         We do not use Your Content to train AI models. Under our cloud AI
@@ -239,10 +243,10 @@ export default function SonaTerms() {
 
       <h2>10. Third-Party Services</h2>
       <p>
-        Sona transmits content to a secure enterprise cloud AI service,
-        sends usage analytics to Mixpanel, sends crash diagnostics to our
-        internal bug-reporting service, and uses Apple StoreKit for in-app
-        purchases. Each of
+        Sona transmits content through our server to a secure enterprise
+        cloud AI service, sends usage analytics (including the text of
+        what you ask) and crash reports to Mixpanel, and uses Apple
+        StoreKit for in-app purchases. Each of
         these services is governed by its own terms; see our{" "}
         <a href="/chatty/privacy">Privacy Policy</a> for the full
         breakdown. Your use of Sona constitutes acceptance of those terms

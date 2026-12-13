@@ -23,7 +23,7 @@ const sections: Section[] = [
       },
       {
         q: "How do I use voice input?",
-        a: "On iPhone, tap the mic icon in the chat composer to enter voice mode \u2014 you can dictate or have a hands-free spoken back-and-forth. On Apple Watch, tap the mic icon in the toolbar of any chat, or tap the text field to bring up watchOS dictation. Speech-to-text uses Apple\u2019s on-device speech framework where supported by your locale.",
+        a: "On iPhone, tap the mic icon in the chat composer to enter voice mode \u2014 you can dictate or have a hands-free spoken back-and-forth. On Apple Watch, tap the mic icon in the toolbar of any chat, or tap the text field to bring up watchOS dictation. On iPhone, Apple\u2019s speech recognition turns your voice into text. On Apple Watch, the mic icon records what you say and sends the recording to our server, which has our cloud AI provider\u2019s speech service transcribe it; the recording isn\u2019t stored. watchOS dictation from the text field is handled by Apple.",
       },
       {
         q: "How do I attach an image?",
@@ -81,7 +81,7 @@ const sections: Section[] = [
       },
       {
         q: "Does Sona Pro work on my Apple Watch?",
-        a: "Yes. When your iPhone is paired and nearby, your Pro entitlement automatically syncs to the Watch through Apple\u2019s WatchConnectivity framework. The Watch unlocks unlimited messages and all personas at the same time as iPhone. The Watch cannot initiate purchases itself \u2014 if you tap a Pro feature on Watch while on the free tier, you\u2019ll see a notice asking you to upgrade in Sona on iPhone.",
+        a: "Yes. When your iPhone is paired and nearby, your Pro entitlement automatically syncs to the Watch through Apple\u2019s WatchConnectivity framework. The Watch unlocks unlimited messages and all personas at the same time as iPhone. You can also subscribe on the Watch: open Settings in Sona on the Watch, or tap a Pro feature, and pick Sona Pro Monthly or Yearly. Apple processes the payment. Sona Pro Lifetime is sold on iPhone.",
       },
       {
         q: "Is Sona Pro Family Shared?",
@@ -94,15 +94,15 @@ const sections: Section[] = [
     faqs: [
       {
         q: "Does Sona send my messages to a server?",
-        a: "Yes. Sona uses a secure enterprise cloud AI service to generate AI responses. Your message text \u2014 plus any image you attach, recent context from the same conversation, the persona\u2019s system prompt, and any facts you saved as Memory \u2014 is sent to our cloud AI provider over HTTPS so the AI can respond. We do not attach your name or email (we don\u2019t have either). Under our provider\u2019s enterprise terms, your prompts are not used to train AI models, and retention is limited to 30 days for abuse monitoring. See the Privacy Policy for the full breakdown.",
+        a: "Yes. Sona uses a secure enterprise cloud AI service to generate AI responses. Your message text \u2014 plus any image you attach, recent context from the same conversation, the persona\u2019s system prompt, and the facts saved in Memory \u2014 goes over HTTPS to our server, which passes it to our cloud AI provider so the AI can respond. Our server keeps the text of your messages and Sona\u2019s replies, with no automatic deletion date, to fix problems and improve the app (it doesn\u2019t keep your photos or voice recordings), and the text of what you ask also goes to our analytics service, Mixpanel. Sona never asks for your name or email and doesn\u2019t attach them to requests, but anything you type, a name included, is sent as you wrote it. Under our provider\u2019s enterprise terms, your prompts are not used to train AI models. See the Privacy Policy for the full breakdown.",
       },
       {
         q: "Where are my conversations stored?",
-        a: "Conversations, persona memory, streaks, and starred messages are stored on your device, in the app\u2019s sandboxed storage. WatchConnectivity syncs them between your iPhone and Apple Watch using a direct, encrypted, device-to-device channel.",
+        a: "Conversations, persona memory, streaks, and starred messages are stored on your device, in the app\u2019s sandboxed storage. WatchConnectivity syncs them between your iPhone and Apple Watch using a direct, encrypted, device-to-device channel. Our server also keeps the text of your messages and Sona\u2019s replies, as described above.",
       },
       {
         q: "How do I delete all my data?",
-        a: "Open Sona \u2192 Settings \u2192 Data \u2192 Delete all local data. This permanently wipes conversations, persona memory, streaks, and starred messages on iPhone and pushes a wipe to your paired Apple Watch. Uninstalling Sona also deletes everything on that device.",
+        a: "Open Sona \u2192 Settings \u2192 Data \u2192 Delete all local data. This permanently wipes conversations, persona memory, streaks, and starred messages on iPhone and pushes a wipe to your paired Apple Watch. Uninstalling Sona also deletes everything on that device. Neither removes what our server or Mixpanel has already received.",
       },
     ],
   },
@@ -115,7 +115,7 @@ const sections: Section[] = [
       },
       {
         q: "Voice input doesn\u2019t transcribe my speech.",
-        a: "Confirm Sona has Microphone and (on iPhone) Speech Recognition permission: iOS Settings \u2192 Sona \u2192 toggle both on. On Apple Watch, the dictation interface uses watchOS\u2019s system speech recognizer; if it fails to transcribe, try a quieter environment or a slower cadence.",
+        a: "Confirm Sona has Microphone and (on iPhone) Speech Recognition permission: iOS Settings \u2192 Sona \u2192 toggle both on. On Apple Watch, the mic icon sends your recording to our server to be transcribed, so the Watch needs an internet connection; dictation from the text field uses watchOS\u2019s own speech recognizer. If either fails to transcribe, try a quieter environment or a slower cadence.",
       },
       {
         q: "My Apple Watch shows \u201cDaily limit reached\u201d but my iPhone still works.",
@@ -123,11 +123,11 @@ const sections: Section[] = [
       },
       {
         q: "I can\u2019t hear AI responses spoken aloud.",
-        a: "On iPhone, the speak-aloud feature uses Apple\u2019s text-to-speech and respects the system Silent switch and volume. Make sure your phone is not muted, raise the volume, and tap the speaker icon on a message to play it. On Apple Watch, enable \u201cSpeak Responses\u201d in the chat toolbar; ensure your wrist is unraised or you\u2019re using paired AirPods.",
+        a: "Sona reads replies aloud by sending their text to our server, which has our cloud AI provider\u2019s text-to-speech voice them; if that isn\u2019t available, Apple\u2019s voice on your device reads the reply instead. On iPhone, raise the volume and tap the speaker icon on a message to play it. On Apple Watch, enable \u201cSpeak Responses\u201d in the chat toolbar; ensure your wrist is unraised or you\u2019re using paired AirPods.",
       },
       {
         q: "Sona crashed. What should I do?",
-        a: "Crashes automatically generate an anonymous diagnostic report (no message content, no screenshots) that we use to find and fix the issue. If the crash is reproducible, please email founder@heywrist.com with the steps and your iOS/watchOS version so we can prioritise it.",
+        a: "On iPhone, crashes automatically send a diagnostic report to Mixpanel, linked to the same device identifier as Sona\u2019s other usage data: the type of crash and where in the code it happened, with no message content and no screenshots. We use it to find and fix the issue. If the crash is reproducible, please email founder@heywrist.com with the steps and your iOS/watchOS version so we can prioritise it.",
       },
     ],
   },

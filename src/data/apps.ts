@@ -231,9 +231,9 @@ export const LIVE_APPS: readonly LiveApp[] = [
       purchase: "A monthly or yearly subscription, or a one-time lifetime purchase.",
     },
     privacy: [
-      "No account and no sign-up. Sona never sees your name or email.",
-      "Your messages are sent to a cloud AI service to generate the replies.",
-      "Sona uses Mixpanel for opt-out usage analytics, which include the text of what you ask but never Sona's replies, your persona memories or your photos.",
+      "No account and no sign-up. Sona never asks for your name or email.",
+      "Your messages go through our server, which keeps their text, to a cloud AI service that writes the replies.",
+      "Sona uses Mixpanel for usage analytics, which include the text of what you ask but never Sona's replies, your persona memories or your photos.",
     ],
     links: { privacy: "/chatty/privacy", terms: "/chatty/terms", support: "/chatty/support" },
     theme: themes.sona,
