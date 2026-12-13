@@ -420,7 +420,7 @@ export const LIVE_APPS: readonly LiveApp[] = [
     privacy: [
       "No account and no ads. Your habits sync through your own iCloud.",
       "Apple Health access is read-only: Streaky does not write data to Apple Health.",
-      "Mixpanel receives anonymous usage events, never your completion notes or Health data.",
+      "Mixpanel receives usage events tied to a device identifier, never your completion notes or Health readings.",
     ],
     links: { privacy: "/streaky/privacy", terms: "/streaky/terms", support: "/streaky/support" },
     theme: themes.streaky,

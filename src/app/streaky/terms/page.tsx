@@ -10,7 +10,7 @@ export default function StreakyTerms() {
   return (
     <PolicyLayout appName="Streaky" title="Terms & Conditions">
       <p><strong>Effective Date:</strong> April 1, 2026</p>
-      <p><strong>Last Updated:</strong> April 1, 2026</p>
+      <p><strong>Last Updated:</strong> December 13, 2026</p>
 
       <p>
         These Terms &amp; Conditions (&quot;Terms&quot;) govern your use of the Streaky
@@ -44,8 +44,10 @@ export default function StreakyTerms() {
 
       <h2>4. In-App Purchases</h2>
       <p>
-        Streaky may offer premium features through one-time in-app purchases.
-        All purchases are processed by Apple and subject to Apple&apos;s{" "}
+        Streaky may offer premium features through in-app purchases: monthly
+        and yearly subscriptions that renew automatically until you cancel them,
+        and a one-time lifetime purchase. All purchases are processed by Apple
+        and subject to Apple&apos;s{" "}
         <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener noreferrer">
           Standard EULA
         </a>.

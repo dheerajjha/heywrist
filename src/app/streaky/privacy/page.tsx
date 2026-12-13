@@ -10,7 +10,7 @@ export default function StreakyPrivacy() {
   return (
     <PolicyLayout appName="Streaky" title="Privacy Policy">
       <p><strong>Effective Date:</strong> May 13, 2026</p>
-      <p><strong>Last Updated:</strong> October 23, 2026</p>
+      <p><strong>Last Updated:</strong> December 13, 2026</p>
 
       <p>
         Hey Wrist (&quot;we,&quot; &quot;us,&quot; or &quot;our&quot;) built Streaky as a premium habit
@@ -23,12 +23,11 @@ export default function StreakyPrivacy() {
         never sees your name or email. Your habit data, completion history,
         streaks, and preferences are stored on your device and synced through
         your private iCloud account, which we cannot read. We use Mixpanel for
-        anonymous usage analytics so we know which features matter and where to
-        invest engineering effort. Versions of Streaky before 1.7.3 include the
-        name you gave a habit in events about it; 1.7.3 and later send only the
-        name&apos;s length, never the name &mdash; see Section 4. There is no
-        in-app analytics switch: to opt out, email us and we will disable
-        analytics for your installation in the next app update (Section 4).
+        usage analytics, tied to an identifier for your device, so we know which
+        features matter and where to invest engineering effort. Versions of
+        Streaky before 1.7.3 include the name you gave a habit in events about
+        it; 1.7.3 and later send only the name&apos;s length, never the name
+        &mdash; see Section 4. Streaky has no setting to turn analytics off.
         Apple processes any in-app purchases &mdash; we never receive your
         payment information.
       </p>
@@ -43,11 +42,13 @@ export default function StreakyPrivacy() {
         following categories to enable automatic habit completion:
       </p>
       <ul>
-        <li><strong>Activity</strong> — steps, active calories, exercise minutes, stand hours</li>
+        <li><strong>Activity</strong> — steps, active calories, exercise minutes, stand minutes</li>
         <li><strong>Fitness</strong> — walking/running distance, cycling distance, swimming distance, flights climbed</li>
+        <li><strong>Workouts</strong> — whether you logged a workout (any workout, or a run, ride, yoga, strength, Pilates or hiking workout)</li>
         <li><strong>Mindfulness</strong> — mindful minutes</li>
         <li><strong>Sleep</strong> — sleep duration (for sleep-related habits)</li>
-        <li><strong>Nutrition</strong> — water intake (for hydration habits)</li>
+        <li><strong>Nutrition</strong> — water intake (for hydration habits) and caffeine intake</li>
+        <li><strong>Body measurements</strong> — whether you logged your weight (for weigh-in habits)</li>
       </ul>
       <p>
         Streaky reads HealthKit data solely to check whether health-related
@@ -89,14 +90,15 @@ export default function StreakyPrivacy() {
       <h3>1.4 Siri Shortcuts</h3>
       <p>
         Streaky supports Siri Shortcuts for hands-free habit completion. Siri
-        interaction data is processed by Apple on your device. We do not receive
-        or store any Siri interaction data.
+        interaction data is processed by Apple on your device. We never receive
+        what you say to Siri; when a Streaky shortcut runs, Mixpanel receives
+        which Streaky action ran and whether it completed a habit (Section 4).
       </p>
 
       <h3>1.5 Information We Do NOT Collect</h3>
       <p>Streaky does not collect, access, or request:</p>
       <ul>
-        <li>Your name, email address, or any personally identifiable information</li>
+        <li>Your name or email address</li>
         <li>Device location (GPS or Location Services)</li>
         <li>Contacts, photos, calendar, or microphone access</li>
         <li>Apple&apos;s Advertising Identifier (IDFA), and we do not use the App Tracking Transparency framework &mdash; we do not track you across other apps or websites</li>
@@ -116,10 +118,19 @@ export default function StreakyPrivacy() {
 
       <h2>3. Data Sharing</h2>
       <p>
-        We do not share, sell, rent, trade, or disclose your habit data,
-        completion history, or any personally identifiable information to any
-        third party. The only third party that receives data from Streaky is
-        Mixpanel, and only the anonymous usage events described in Section 4.
+        We do not sell, rent, or trade your data. The only third party that
+        receives data from Streaky is Mixpanel, which receives the usage events
+        described in Section 4, including events about the habits you create
+        and complete.
+      </p>
+      <p>
+        <strong>Update notices.</strong>{" "}When you open Streaky on iPhone or
+        iPad, and each time you return to it, it asks our server
+        (config.heywrist.com) whether there is a notice for its version, such
+        as an available update. That request carries the app version and build,
+        the iOS version, your preferred language and a random number used to
+        roll notices out gradually, and nothing about your habits. Like any web
+        request, it also shows the server your IP address.
       </p>
 
       <h2>4. Analytics &mdash; Mixpanel</h2>
@@ -129,14 +140,19 @@ export default function StreakyPrivacy() {
           Mixpanel
         </a>{" "}
         to understand how the app is used and where to invest engineering
-        effort. The data we send is intentionally minimal:
+        effort. We send:
       </p>
       <ul>
-        <li>An anonymous device identifier derived from Apple&apos;s <code>identifierForVendor</code> (resets when you delete the app from all your devices and is not shared with other apps)</li>
-        <li>App version, build number, iOS/watchOS version, and device model</li>
+        <li>A device identifier derived from Apple&apos;s <code>identifierForVendor</code>, which links your events together. Deleting Streaky does not always reset it. It is not your name, email or advertising identifier</li>
+        <li>App version, build number, iOS version, device model and screen size, your device&apos;s language and the app&apos;s language, a random ID for each app session, whether it is an App Store or test install, and when Streaky first and last ran on your device</li>
+        <li>Display and usage context &mdash; light or dark mode, text size range, whether notifications are allowed, and roughly how long you have used Streaky (in ranges such as 1&ndash;6 days)</li>
         <li>Event names &mdash; e.g. &quot;habit created&quot;, &quot;habit completed&quot;, &quot;settings viewed&quot;, &quot;paywall shown&quot;, &quot;purchase completed&quot;</li>
-        <li>Coarse event properties &mdash; habit type/category (e.g. &quot;positive&quot;, &quot;timed&quot;), schedule type, source screen, theme choice, language</li>
+        <li>Event properties &mdash; habit settings such as type and category (e.g. &quot;positive&quot;, &quot;timed&quot;), schedule, icon and color (an emoji you type is replaced with a placeholder), reminder time, timer length, and whether a habit has a note or a link (never their contents); streak lengths, completion rates, and counts of habits and completions; how long a timer ran; how soon after first opening Streaky you first checked off a habit; which screen, button, template or starter habit an action came from; theme choice and language</li>
         <li><strong>The length of a habit&apos;s name</strong> &mdash; the number of characters, never the name itself. Versions before 1.7.3 sent the name instead; see below</li>
+        <li>Shortcuts, notifications, Apple Watch and widgets &mdash; which Streaky shortcut ran, a notification being opened, marked done or snoozed, and habits completed or undone on Apple Watch or in a widget (sent by the iPhone app)</li>
+        <li>Purchases &mdash; the paywall being shown, plans tapped, purchases and restores started, completed, pending, cancelled or failed (with the product, whether it was a free trial, and the reason for a failure), billing problems Apple reports, and whether you have Streaky Premium and on which plan</li>
+        <li>Diagnostics &mdash; crash, hang and exit reports from Apple&apos;s MetricKit, such as the crash type and code, up to ten stack frames from the thread that crashed (as positions in the code, not data), how long a hang lasted, counts of how the app exited, the app build, iOS version and device type. They contain nothing from your habits</li>
+        <li><strong>An approximate location from your IP address.</strong> Like most online services, Mixpanel receives the IP address the data comes from and may use it to estimate your country, region and city</li>
       </ul>
       <p>
         <strong>About habit names.</strong>{" "}A habit name can be personal, so
@@ -145,26 +161,24 @@ export default function StreakyPrivacy() {
         1.7.3 sent the name you typed, and an install that has not updated yet
         still does &mdash; so if you are on an earlier version, please treat a
         habit name as something you have shared with us until you update. You can
-        also rename a habit to something neutral, or opt out of analytics by
-        email as described at the end of this section.
+        also rename a habit to something neutral.
       </p>
       <p>
-        We <strong>never</strong> send your completion notes, your HealthKit
-        data, your iCloud data, or any personally identifiable information such
-        as your name or email address to Mixpanel.
+        We <strong>never</strong> send your completion notes, a habit&apos;s
+        pinned note or link, your HealthKit readings, or your name or email
+        address to Mixpanel. When Apple Health marks a habit done for you, the
+        events Mixpanel receives say only that it happened automatically, not
+        which habit it was or what Health recorded.
       </p>
       <p>
         Mixpanel is not used for advertising or for cross-app tracking, and
         Streaky does not use Apple&apos;s App Tracking Transparency framework.
       </p>
       <p>
-        <strong>Opt out:</strong> if you do not want Streaky to send anonymous
-        analytics events, email{" "}
-        <a href="mailto:founder@heywrist.com">founder@heywrist.com</a> and we
-        will disable analytics for your installation in the next app update.
-        Streaky does <strong>not</strong> include any advertising SDKs, social
-        media SDKs, or third-party crash-reporting services that transmit
-        personal data.
+        Streaky has no setting to turn analytics off. It does{" "}
+        <strong>not</strong> include any advertising SDKs, social media SDKs, or
+        a separate crash-reporting service: the crash reports described above go
+        to Mixpanel with the other events.
       </p>
       <p>
         Apple may also collect aggregated, anonymized telemetry as part of
@@ -179,9 +193,11 @@ export default function StreakyPrivacy() {
       <p>
         Streaky&apos;s Apple Watch app allows you to view and complete habits from
         your wrist. Home Screen and Lock Screen widgets display your habit
-        progress. All widget and watch data is synced via your private iCloud
-        account or local shared app group storage. No data passes through
-        external servers.
+        progress. Widget and watch data moves only through your private iCloud
+        account, Apple&apos;s connection between your iPhone and Apple Watch, or
+        shared storage on the device; it does not pass through our servers.
+        When you complete a habit on the Watch or in a widget, the iPhone app
+        sends Mixpanel an event recording it (Section 4).
       </p>
 
       <h2>6. Data Retention &amp; Deletion</h2>
@@ -194,8 +210,12 @@ export default function StreakyPrivacy() {
       </ul>
       <p>
         When you uninstall Streaky, all locally stored data is permanently
-        removed. iCloud data can be removed from Settings → [your name] →
-        iCloud → Manage Storage.
+        removed, except one small keychain item that records when Streaky was
+        first opened after installing, so that a reinstall can be told apart
+        from a new install (iCloud Keychain syncs it if you use it). iCloud data
+        can be removed from Settings → [your name] → iCloud → Manage Storage.
+        Uninstalling does not remove analytics events Streaky has already sent
+        to Mixpanel.
       </p>
 
       <h2>7. Children&apos;s Privacy</h2>
@@ -208,8 +228,8 @@ export default function StreakyPrivacy() {
       <p>
         Your habit data is stored on your device and in your personal iCloud
         account &mdash; we do not operate any servers that hold it. The
-        anonymous analytics events described in Section 4 are processed by
-        Mixpanel, which may store them on infrastructure outside your country.
+        analytics events described in Section 4 are processed by Mixpanel,
+        which may store them on infrastructure outside your country.
         See{" "}
         <a href="https://mixpanel.com/legal/privacy-policy/" target="_blank" rel="noopener noreferrer">
           Mixpanel&apos;s Privacy Policy
