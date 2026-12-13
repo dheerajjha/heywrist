@@ -491,7 +491,7 @@ export const LIVE_APPS: readonly LiveApp[] = [
     },
     privacy: [
       "No bank link and no account. Billsoon never connects to a bank and has no server of its own.",
-      "It sends anonymous product-usage analytics to Mixpanel.",
+      "It sends product-usage analytics and crash reports to Mixpanel, tied to a device identifier rather than to your name.",
       "It won't cancel a subscription on your behalf, and it shows no ads.",
     ],
     links: { privacy: "/billsoon/privacy", terms: "/billsoon/terms", support: "/billsoon/support" },
