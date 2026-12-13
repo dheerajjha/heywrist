@@ -186,7 +186,7 @@ export const LIVE_APPS: readonly LiveApp[] = [
     privacy: [
       "Your recordings are stored on your device and, if iCloud sync is enabled, in your private iCloud.",
       "Transcription uses Apple's Speech framework: on your iPhone when it can, otherwise through Apple's speech service.",
-      "Transcript text goes to our AI service only when you ask for a summary. Recordy does not send audio to our servers.",
+      "Transcript text goes to our AI service, which keeps it, only when you ask for a summary. Recordy does not send audio to our servers.",
       "Mixpanel receives pseudonymous usage events, such as which features you use, but not your recordings or transcript text.",
     ],
     links: { privacy: "/recordy/privacy", terms: "/recordy/terms", support: "/recordy/support" },

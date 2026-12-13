@@ -10,7 +10,7 @@ export default function RecordyTerms() {
   return (
     <PolicyLayout appName="Recordy" title="Terms & Conditions">
       <p><strong>Effective Date:</strong> April 1, 2026</p>
-      <p><strong>Last Updated:</strong> April 1, 2026</p>
+      <p><strong>Last Updated:</strong> December 13, 2026</p>
 
       <p>
         These Terms &amp; Conditions (&quot;Terms&quot;) govern your use of the Recordy
@@ -50,8 +50,11 @@ export default function RecordyTerms() {
       <p>
         All recordings, transcriptions, summaries, and other content you create
         with Recordy are your property. They are stored on your device (and
-        optionally in your personal iCloud account) and we have no access to
-        them. You retain all rights, title, and interest in your content.
+        optionally in your personal iCloud account), and we have no access to
+        your recordings. When you ask for an AI summary, the transcript text is
+        sent to our AI service, which keeps it and the summary it returns, as
+        our Privacy Policy describes. You retain all rights, title, and
+        interest in your content.
       </p>
       <p>
         You are solely responsible for backing up your recordings. We are not
@@ -61,7 +64,8 @@ export default function RecordyTerms() {
 
       <h2>5. In-App Purchases</h2>
       <p>
-        Recordy may offer premium features through one-time in-app purchases.
+        Recordy offers premium features through auto-renewing subscriptions and
+        a one-time lifetime purchase.
         All purchases are processed by Apple through the App Store and are
         subject to Apple&apos;s{" "}
         <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener noreferrer">

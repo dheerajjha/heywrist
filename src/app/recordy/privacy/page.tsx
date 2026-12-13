@@ -10,7 +10,7 @@ export default function RecordyPrivacy() {
   return (
     <PolicyLayout appName="Recordy" title="Privacy Policy">
       <p><strong>Effective Date:</strong> April 1, 2026</p>
-      <p><strong>Last Updated:</strong> October 30, 2026</p>
+      <p><strong>Last Updated:</strong> December 13, 2026</p>
 
       <p>
         Hey Wrist (&quot;we,&quot; &quot;us,&quot; or &quot;our&quot;) built Recordy as a premium
@@ -21,8 +21,8 @@ export default function RecordyPrivacy() {
       <p>
         <strong>In short:</strong> Your recordings are stored on your device
         and, if enabled, in your private iCloud. Apple may process audio through
-        its speech service when on-device recognition cannot complete. We do
-        not receive your audio. Transcript text is sent to our AI service only
+        its speech service when on-device recognition is not available for the
+        language or cannot complete. We do not receive your audio. Transcript text is sent to our AI service only
         when you ask for a summary — see Section 3.
       </p>
 
@@ -40,8 +40,9 @@ export default function RecordyPrivacy() {
       <h3>1.2 Speech Recognition</h3>
       <p>
         Recordy uses Apple&apos;s Speech framework and requests on-device
-        recognition when it is supported. If that attempt cannot complete for a
-        retryable reason, Recordy may retry with Apple&apos;s server-based speech
+        recognition when your iPhone supports it for the language being
+        transcribed. When it does not, or when that attempt cannot complete for
+        a retryable reason, Recordy uses Apple&apos;s server-based speech
         recognizer. In that case, Apple may process the audio being transcribed.
         Long recordings are split on your device into shorter segments before
         recognition; the same on-device and Apple server paths apply to those
@@ -51,7 +52,7 @@ export default function RecordyPrivacy() {
         <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener noreferrer">
           Apple&apos;s Privacy Policy
         </a>
-        {" for Apple&apos;s handling of speech data."}
+        {" for Apple's handling of speech data."}
       </p>
 
       <h3>1.3 iCloud Sync</h3>
@@ -60,7 +61,9 @@ export default function RecordyPrivacy() {
         bookmarks, and organizational data (folders, tags) across your devices
         using Apple&apos;s CloudKit framework. This data is stored in your private
         iCloud container and is accessible only to you. We do not have access to
-        your iCloud data.
+        your iCloud data. Recordy also keeps a small marker in your Keychain,
+        which iCloud Keychain syncs if you use it, so it can tell a reinstall
+        from a new install.
       </p>
       <p>
         You can disable iCloud sync at any time from Settings → [your name] →
@@ -71,16 +74,16 @@ export default function RecordyPrivacy() {
       <h3>1.4 Notifications</h3>
       <p>
         Recordy may request permission to send local notifications (e.g., when a
-        recording transfer from Apple Watch is complete). No notification content
-        is transmitted externally.
+        transcript is ready, or a reminder when you haven&apos;t recorded for a few
+        days). No notification content is transmitted externally.
       </p>
 
       <h3>1.5 Information We Do NOT Collect</h3>
       <p>Recordy does not collect, access, or request:</p>
       <ul>
-        <li>Your name, email address, or any personally identifiable information</li>
+        <li>Your name, email address, or phone number</li>
         <li>Device location (GPS or Location Services)</li>
-        <li>Contacts, photos, or calendar data</li>
+        <li>Contacts, calendar data, or the photos in your library (Recordy only adds a share card to Photos when you choose to save one)</li>
         <li>Health or fitness data</li>
         <li>Device identifiers for tracking purposes</li>
         <li>Browsing history or usage data outside the app</li>
@@ -109,7 +112,7 @@ export default function RecordyPrivacy() {
         server-based service as described in Section 1.2; that path processes
         audio for transcription and does not send it to our AI summary service.
       </p>
-      <p>We keep what you send to AI features to fix problems and improve the app. We never sell it.</p>
+      <p>We keep what you send to AI features, and the replies, to fix problems and improve the app. We never sell it.</p>
 
       <h2>4. Data Sharing</h2>
       <p>
@@ -119,21 +122,35 @@ export default function RecordyPrivacy() {
       <ul>
         <li>
           <strong>Mixpanel</strong> (United States) receives pseudonymous usage
-          and technical diagnostic events, such as which features you use and
-          whether a transcription or subscription load succeeded. The app uses
-          a stable install identifier; there is no account and we do not send
-          your name, email, phone number, folder names, tags, recordings, or
-          transcript text to Mixpanel. You can turn analytics off in Settings
-          → Privacy.
+          and technical diagnostic events, such as which features you use,
+          whether a transcription or subscription load succeeded, and your
+          purchases, free trial and subscription status. Events and a usage
+          profile are linked to a random ID created on your device and include
+          your device model, iOS version, language and app version, plus counts
+          and lengths (such as how many characters a transcript has) rather than
+          the content itself. Mixpanel also receives the IP address the events
+          come from and may use it to estimate your country, region and city.
+          There is no account and we do not send your name, email, phone number,
+          folder names, tags, recordings, or transcript text to Mixpanel. You
+          can turn analytics off in Settings with the Share Anonymous Usage Data
+          switch.
         </li>
         <li>
-          <strong>Apple Speech</strong> may receive audio when the on-device
-          recognizer cannot complete and Recordy retries through Apple&apos;s
-          server-based speech recognition service (Section 1.2).
+          <strong>Apple Speech</strong> may receive audio when on-device
+          recognition is not supported for the language or cannot complete, and
+          Recordy uses Apple&apos;s server-based speech recognition service
+          (Section 1.2).
         </li>
         <li>
           <strong>Our AI service</strong> receives the text of a transcription,
           and only when you ask for a summary — see Section 3.
+        </li>
+        <li>
+          <strong>Our update service</strong> receives the app&apos;s version and
+          build number, your iOS version and preferred language, and a random
+          number from 0 to 99 each time the app opens, so we can show a notice
+          when one is needed, such as asking people on an outdated version to
+          update.
         </li>
       </ul>
       <p>
@@ -150,9 +167,13 @@ export default function RecordyPrivacy() {
       <h2>5. Third-Party Services &amp; SDKs</h2>
       <p>
         Recordy uses <strong>Mixpanel</strong> for product analytics — the usage
-        events described in Section 4 — and sends crash{" "}
-        <em>classifications</em> (the exception type and termination reason,
-        never call stacks or your content) to the same place.
+        events described in Section 4 — and sends Apple&apos;s crash, hang and
+        app-exit diagnostics to the same place: the exception type, signal and
+        termination reason, the app build, iOS version and device type, how
+        long a hang lasted, counts of how the app exited, and up to ten frames
+        of the crashed thread&apos;s call stack, each given as a program or
+        library name and an offset. These reports never include your
+        recordings or transcripts. Turning analytics off stops them too.
       </p>
       <p>
         Apple provides the Speech framework. Depending on on-device
@@ -183,7 +204,9 @@ export default function RecordyPrivacy() {
         Recordings are transferred from the Watch to your paired iPhone using
         Apple&apos;s WatchConnectivity framework — a direct, encrypted,
         device-to-device communication channel. No data passes through external
-        servers during this transfer.
+        servers during this transfer. Usage events from the Watch app, such as
+        a recording started or saved, reach your iPhone the same way, and the
+        iPhone sends them to Mixpanel with its own (Section 4).
       </p>
 
       <h2>7. Data Retention &amp; Deletion</h2>
@@ -197,7 +220,9 @@ export default function RecordyPrivacy() {
       <p>
         When you uninstall Recordy, all locally stored data is permanently
         removed. iCloud data can be removed from Settings → [your name] →
-        iCloud → Manage Storage.
+        iCloud → Manage Storage. Deleting a recording or the app does not
+        remove transcript text and summaries our AI service has already kept
+        (Section 3), or usage events Mixpanel has already received (Section 4).
       </p>
 
       <h2>8. Children&apos;s Privacy</h2>
@@ -210,8 +235,8 @@ export default function RecordyPrivacy() {
       <p>
         Your recordings, transcriptions, and summaries are stored on your device
         and optionally in your personal iCloud account. Apple may process audio
-        through its server-based Speech service when on-device recognition
-        cannot complete. Our AI service, described in Section 3, passes
+        through its server-based Speech service when on-device recognition is
+        not available for the language or cannot complete. Our AI service, described in Section 3, passes
         transcription text to Microsoft Azure OpenAI in the United States (West
         US 3) only when you request a summary. Analytics events are processed
         by Mixpanel in the United States. If you are outside the United States,

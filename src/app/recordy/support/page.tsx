@@ -17,7 +17,7 @@ const faqs = [
   },
   {
     q: "How does transcription work?",
-    a: "Recordy uses Apple\u2019s on-device Speech framework to transcribe recordings. After recording, tap the transcript icon to generate or view the transcription. You can edit, search, and export transcripts.",
+    a: "Recordy uses Apple\u2019s Speech framework to transcribe recordings: on your iPhone when it can, otherwise through Apple\u2019s speech service. After recording, tap the transcript icon to generate or view the transcription. You can edit, search, and export transcripts.",
   },
   {
     q: "Can I record from my Apple Watch?",
@@ -29,7 +29,7 @@ const faqs = [
   },
   {
     q: "Does Recordy sync across devices?",
-    a: "Yes. Recordy uses iCloud to sync recordings across your iPhone and Apple Watch. All data is stored locally first, then synced via your personal iCloud account.",
+    a: "Yes, with Recordy Pro. Recordy uses iCloud to sync recordings across your devices. All data is stored locally first, then synced via your personal iCloud account. Recordings made on Apple Watch transfer to your paired iPhone.",
   },
   {
     q: "What is voice-activated recording?",
