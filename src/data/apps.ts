@@ -560,8 +560,8 @@ export const LIVE_APPS: readonly LiveApp[] = [
       purchase: ANY_PURCHASE,
     },
     privacy: [
-      "There is no account and no sign-in. Your craving log, your quit details and your settings stay in the app's own storage on your devices.",
-      "Anonymous usage events go to Mixpanel; they never carry the contents of your craving log.",
+      "There is no account and no sign-in. Your craving log and your quit details stay in the app's own storage on your devices.",
+      "Usage events and crash reports go to Mixpanel under an identifier for your device. They note things like when a rescue or slip happens and how long a rescue ran, never what you are quitting, your quit details, or a craving's intensity or trigger.",
       "No ads and no cross-app tracking.",
     ],
     note: "Quitwave is not a medical app. It offers general information and a breathing exercise, not treatment, diagnosis or medical advice.",

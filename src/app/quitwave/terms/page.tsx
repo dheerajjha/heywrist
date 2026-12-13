@@ -10,6 +10,7 @@ export default function QuitwaveTerms() {
   return (
     <PolicyLayout appName="Quitwave" slug="quitwave" title="Terms of Use">
       <p><strong>Effective Date:</strong> September 18, 2026</p>
+      <p><strong>Last Updated:</strong> December 13, 2026</p>
 
       <h2>1. The agreement your purchase is sold under</h2>
       <p>
@@ -52,7 +53,7 @@ export default function QuitwaveTerms() {
       <p>
         There is no account. What you record stays on your devices, and deleting the app deletes it.
         See the <a href="/quitwave/privacy">Privacy Policy</a> for the detail, including the
-        anonymous analytics the app sends.
+        analytics and crash reports the app sends.
       </p>
 
       <h2>5. Acceptable use</h2>

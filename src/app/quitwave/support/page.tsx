@@ -25,7 +25,7 @@ const faqs = [
   },
   {
     q: "Where does my data live?",
-    a: "On your devices. There is no account, no sign-in and no server of ours holding your craving log. Settings → Your data → “Delete all my data” wipes everything from the device, and deleting the app does the same thing.",
+    a: "On your devices. There is no account, no sign-in and no server of ours holding your craving log. Usage analytics and crash reports go to Mixpanel under an identifier for your device: they note things like when a rescue or slip happens and how long a rescue ran, never what you are quitting, your quit details, or a craving’s intensity or trigger. The privacy policy lists everything they include. Settings → Your data → “Delete all my data” wipes your log, quit details and settings from the device, and deleting the app does the same thing.",
   },
   {
     q: "How do I add the widgets?",
@@ -45,7 +45,7 @@ const faqs = [
   },
   {
     q: "What is the weekly read, and where does it come from?",
-    a: "It is two or three plain sentences about your week on the Patterns tab: whether cravings got shorter, which hour is hardest, which trigger comes up most. It is generated on your device from your own log. Nothing is sent anywhere, and no outside service is involved.",
+    a: "It is two or three plain sentences about your week on the Patterns tab: whether cravings got shorter, which hour is hardest, which trigger comes up most. It is generated on your device from your own log. The read and your log are not sent anywhere, and no outside service is involved.",
   },
   {
     q: "Why does the Patterns tab say it needs more data?",
