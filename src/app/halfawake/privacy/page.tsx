@@ -10,7 +10,7 @@ export default function HalfAwakePrivacy() {
   return (
     <PolicyLayout appName="Half Awake" slug="halfawake" title="Privacy Policy">
       <p><strong>Effective Date:</strong>{" "}September 18, 2026</p>
-      <p><strong>Last Updated:</strong>{" "}November 23, 2026</p>
+      <p><strong>Last Updated:</strong>{" "}December 13, 2026</p>
 
       <p>
         Hey Wrist built Half Awake as a voice dream journal for iPhone and Apple Watch.
@@ -29,6 +29,10 @@ export default function HalfAwakePrivacy() {
       <p>
         The Watch sends completed recordings and dictated words to your phone using Apple&apos;s
         WatchConnectivity queues. That is a transfer between your devices, not an upload to us.
+        The Watch app has no analytics SDK of its own; it passes its usage events (capture starts
+        and stops, recording length and complication use) to your phone the same way, and the phone
+        sends them to Mixpanel with the events described below. Dictating on the Watch uses
+        Apple&apos;s system keyboard, which Apple provides under its own privacy terms.
         Phone recordings are not sent to a speech server by the shipping app. Apple&apos;s on-device
         SpeechAnalyzer and the legacy recognizer&apos;s required on-device mode process speech locally;
         if no supported local engine can work, the app offers typing and preserves unfinished audio.
@@ -55,7 +59,7 @@ export default function HalfAwakePrivacy() {
           A journal export or share card is explicit user action through the system share sheet.
           A card transfers its rendered image, including the visible title/date and optional text
           excerpt, not the source recording or other entries. A destination you choose has its own
-          privacy terms. The app does not send messages or share anything without your action.
+          privacy terms. The app does not send messages or share your entries without your action.
         </li>
         <li>Widgets you choose to install can display dream titles outside the locked journal.</li>
       </ul>
@@ -69,16 +73,20 @@ export default function HalfAwakePrivacy() {
         titles, summaries, tag text, search text and reminder text are not sent in those events.
       </p>
       <p>
-        Other event properties include onboarding pages, feature/settings names, permission results,
-        search character counts, journal/export/recap counts, recall streak milestones, share-card
-        options, transcription/analysis engine names, outcome and error codes, rating-prompt triggers,
-        and notification kind, scheduled time, repeat/count/delay settings and interaction outcomes.
-        Purchase events include product identifiers, price and currency where a paid purchase
+        Other event properties include onboarding pages, feature names, settings names and their new
+        values (such as on/off, appearance or transcription language), permission results, transcript
+        and search character counts, journal/export/recap counts, recall streak milestones, the time
+        from installation to the first saved dream, share-card options, transcription/analysis engine
+        names, outcome and error codes, rating-prompt triggers, and notification kind, scheduled time,
+        repeat/count/delay settings and interaction outcomes. Purchase events include product
+        identifiers, the plans you tap on the paywall, price and currency where a paid purchase
         completes, trial duration, purchase source, cancellation/error outcomes and entitlement tier.
       </p>
       <p>
         Events also include session and installation identifiers, device/app language, app version
-        and build, and whether the installation is App Store, sandbox or development. First-open
+        and build, whether the installation is App Store, sandbox or development, your current plan
+        and whether Pro is active, a range for how long ago the app was installed, the light or dark
+        appearance, the text-size category and notification permission status. First-open
         events include new/reinstall/unknown classification, platform and Keychain status codes. Mixpanel
         keeps a pseudonymous profile with first/last-seen timestamps and version/build information.
         Its SDK adds device model, operating-system and SDK versions, screen size and network/carrier

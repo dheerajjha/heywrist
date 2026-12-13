@@ -13,7 +13,7 @@ const faqs = [
   },
   {
     q: "Does my voice get sent anywhere?",
-    a: "No. The recording is written to the app’s own container on your device and is never uploaded — there is no code in the app that sends audio anywhere. Speech becomes text using your own device’s transcription. If the language you have chosen has no on-device model, the app says so and asks you to type it instead, rather than sending the audio to a server to be understood.",
+    a: "Not to us, and the app never sends a recording to a speech server. A recording made on the phone stays in the app’s own container on the phone. One made on the Watch is handed to your paired iPhone over Apple’s Watch Connectivity and transcribed there; that is a transfer between your own devices, not an upload. Speech becomes text using your own device’s transcription. If the language you have chosen has no on-device model, the app says so and asks you to type it instead, rather than sending the audio to a server to be understood. Dictating on the Watch instead of recording uses Apple’s own keyboard dictation, under Apple’s terms.",
   },
   {
     q: "It says there is no on-device model for my language. Now what?",
@@ -21,7 +21,7 @@ const faqs = [
   },
   {
     q: "Who writes the title and the summary?",
-    a: "Your device does. Where your hardware provides on-device intelligence, that writes them; where it does not, a keyword engine built into the app does the job instead, less gracefully. Settings → About names which of the two ran on your device. Either way nothing leaves the phone, and either way you can edit every word: tap the entry, tap Edit.",
+    a: "Your device does. Where your hardware provides on-device intelligence, that writes them; where it does not, a keyword engine built into the app does the job instead, less gracefully. Settings → About names which of the two ran on your device. Either way the writing happens on the phone and nothing is sent to a server to do it, and either way you can edit every word: tap the entry, tap Edit.",
   },
   {
     q: "Why does my Watch capture take a moment to appear on the phone?",
@@ -57,11 +57,11 @@ const faqs = [
   },
   {
     q: "Can I get my journal out of the app?",
-    a: "Yes, with Pro: Settings → Export as Markdown, or Export as JSON. Markdown drops straight into any notes app; JSON keeps every field including the tags and the mood. Because everything lives on your device, exporting is also how you back it up — deleting the app deletes the journal.",
+    a: "Yes, with Pro: Settings → Export as Markdown, or Export as JSON. Markdown drops straight into any notes app; JSON keeps every field including the tags and the mood. Unless you turn on iCloud sync, the journal lives on your device, so exporting is also how you back it up — deleting the app deletes the journal.",
   },
   {
     q: "How do I delete everything?",
-    a: "Open Settings by tapping the moon icon at the top right of the first screen, scroll to “Your data”, and tap “Delete everything”. That erases every entry and every audio file from the device and cannot be undone. There is no account and no server of ours, so there is nothing left anywhere else.",
+    a: "Open Settings by tapping the moon icon at the top right of the first screen, scroll to “Your data”, and tap “Delete journal entries”. That erases every entry, any unfinished text and the deleted entries’ recordings from this iPhone, and cannot be undone. Recordings the app recovered or could not match to an entry are kept on the phone for safety; deleting the app removes them. It does not cancel recordings still queued on the Watch, and a recording that failed to transfer stays on the Watch until you delete the Watch app. If iCloud sync is on, the deletion is also passed to your private iCloud database. There is no account and no server of ours holding your dreams, but usage analytics already sent to Mixpanel are not erased.",
   },
 ];
 

@@ -10,6 +10,7 @@ export default function HalfAwakeTerms() {
   return (
     <PolicyLayout appName="Half Awake" slug="halfawake" title="Terms of Use">
       <p><strong>Effective Date:</strong> September 18, 2026</p>
+      <p><strong>Last Updated:</strong> December 13, 2026</p>
 
       <h2>1. The Agreement You Are Actually Under</h2>
       <p>
@@ -53,9 +54,10 @@ export default function HalfAwakeTerms() {
       </p>
       <p>
         Because they live on your device, <strong>keeping them is your responsibility</strong>.
-        Deleting the app deletes the journal. So does &quot;Delete everything&quot; in
-        Settings, which cannot be undone. Half Awake Pro can export the whole journal to
-        Markdown or JSON; if the entries matter to you, export them somewhere you back up.
+        Deleting the app deletes the journal from your device; if you switched sync on, the copy in
+        your private iCloud stays. &quot;Delete journal entries&quot; in Settings deletes the entries,
+        from iCloud too when sync is on, and cannot be undone. Half Awake Pro can export the whole
+        journal to Markdown or JSON; if the entries matter to you, export them somewhere you back up.
       </p>
 
       <h2>4. Free and Paid</h2>
@@ -93,8 +95,8 @@ export default function HalfAwakeTerms() {
       <p>
         Do not attempt to reverse-engineer, decompile or tamper with the app except to the
         extent the law permits regardless of this clause, and do not use it to break the law.
-        There is no sharing, no community and no server, so there is no one else here to
-        misuse.
+        There is no community, no messaging and no server of ours holding entries, so there is no
+        one else here to misuse.
       </p>
 
       <h2>7. Availability and Changes</h2>

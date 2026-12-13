@@ -636,7 +636,7 @@ export const LIVE_APPS: readonly LiveApp[] = [
     privacy: [
       "No account, no sign-in, and no server of ours holding your dreams.",
       "Speech becomes text on the device. Half Awake does not send your recordings to a speech server.",
-      "Usage analytics go to Mixpanel without your dream audio, transcripts, titles, summaries or tags.",
+      "Usage analytics and crash reports go to Mixpanel under a pseudonymous device identifier, without your dream audio, transcripts, titles, summaries or tags.",
     ],
     note: "Half Awake is a journal, for reflection rather than treatment. It gives no medical, psychological or therapeutic advice. If your sleep worries you, please speak to a doctor.",
     links: { privacy: "/halfawake/privacy", terms: "/halfawake/terms", support: "/halfawake/support" },
