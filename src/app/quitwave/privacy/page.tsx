@@ -10,7 +10,7 @@ export default function QuitwavePrivacy() {
   return (
     <PolicyLayout appName="Quitwave" slug="quitwave" title="Privacy Policy">
       <p><strong>Effective Date:</strong> September 18, 2026</p>
-      <p><strong>Last Updated:</strong> December 13, 2026</p>
+      <p><strong>Last Updated:</strong> December 15, 2026</p>
 
       <p>
         Hey Wrist (&quot;we,&quot; &quot;us,&quot; or &quot;our&quot;) built Quitwave, an app for
@@ -25,9 +25,9 @@ export default function QuitwavePrivacy() {
         records are not sent to us or to anyone else. What leaves the device is product analytics
         and crash reports, sent to Mixpanel with an identifier for your device rather than your
         name: which screens were opened, that a rescue started and finished and how long it ran,
-        that a slip was logged, which settings changed, and whether a purchase succeeded. They never
-        include what you are quitting, your quit date, your spending, your &quot;why&quot;, or how
-        strong a craving was or what set it off. We do not sell data and we do not track you across
+        that a slip was logged, which settings changed, and whether a purchase succeeded. Since
+        version 1.0.4 they never include what you are quitting, your quit date, your spending, your
+        &quot;why&quot;, or how strong a craving was or what set it off. We do not sell data and we do not track you across
         other companies&apos; apps or websites.
       </p>
 
@@ -75,6 +75,11 @@ export default function QuitwavePrivacy() {
         was or what set it off, your &quot;why&quot; text, your quit date, your spending or units per
         day, the money you have saved, your name, your email address, your phone number, your
         contacts, your device location (GPS or Location Services), or anything from Apple Health.
+      </p>
+      <p>
+        Versions 1.0.1 to 1.0.3, before 23 November 2026, did send the intensity and trigger you
+        logged for a craving and what you were quitting. That earlier data is still held in
+        Mixpanel; you can ask us to delete yours as described in section 7 below.
       </p>
       <p>
         Mixpanel&apos;s privacy policy is at{" "}
