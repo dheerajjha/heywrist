@@ -77,9 +77,10 @@ export default function QuitwavePrivacy() {
         contacts, your device location (GPS or Location Services), or anything from Apple Health.
       </p>
       <p>
-        Versions 1.0.1 to 1.0.3, before 23 November 2026, did send the intensity and trigger you
-        logged for a craving and what you were quitting. That earlier data is still held in
-        Mixpanel; you can ask us to delete yours as described in section 7 below.
+        Versions 1.0 to 1.0.3, before 23 November 2026, also sent what you were quitting, whether
+        your quit date was still ahead, the milestone you reached, and how strong you rated a
+        craving when you started a rescue. That earlier data is still held in Mixpanel; you can ask
+        us to delete yours as described in section 7 below.
       </p>
       <p>
         Mixpanel&apos;s privacy policy is at{" "}
