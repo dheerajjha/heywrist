@@ -10,7 +10,7 @@ export default function SonaPrivacy() {
   return (
     <PolicyLayout appName="Sona" slug="chatty" title="Privacy Policy">
       <p><strong>Effective Date:</strong> May 1, 2026</p>
-      <p><strong>Last Updated:</strong> December 13, 2026</p>
+      <p><strong>Last Updated:</strong> December 15, 2026</p>
 
       <p>
         Hey Wrist (&quot;we,&quot; &quot;us,&quot; or &quot;our&quot;) builds Sona &mdash; an
@@ -270,10 +270,10 @@ export default function SonaPrivacy() {
       <h2>10. Your Rights and Controls</h2>
       <ul>
         <li><strong>Delete a single conversation:</strong> swipe left on the conversation list.</li>
-        <li><strong>Delete everything on this device:</strong> Settings &rarr; Data &rarr; &quot;Delete all local data&quot;. This wipes conversations, memory, streaks, and starred messages on the iPhone and pushes a wipe to the paired Apple Watch.</li>
+        <li><strong>Delete the conversations on your Apple Watch:</strong> in Sona on the Watch, Settings &rarr; &quot;Clear All Chats&quot;.</li>
         <li><strong>Cancel Sona Pro:</strong> iOS Settings &rarr; your Apple ID &rarr; Subscriptions &rarr; Sona &rarr; Cancel.</li>
         <li><strong>Revoke permissions:</strong> iOS Settings &rarr; Sona &rarr; toggle off Microphone, Camera, Photos, or Notifications.</li>
-        <li><strong>Delete the app:</strong> uninstalling Sona deletes all on-device data permanently.</li>
+        <li><strong>Delete everything on a device:</strong> uninstall Sona from it. That permanently deletes the conversations, memory, streaks and starred messages stored there; the iPhone app has no button that erases them all at once. One small marker stays in your iCloud Keychain and records only that Sona was installed before.</li>
       </ul>
       <p>
         Deleting data in Sona, or deleting the app, removes it from your

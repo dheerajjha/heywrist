@@ -102,7 +102,7 @@ const sections: Section[] = [
       },
       {
         q: "How do I delete all my data?",
-        a: "Open Sona \u2192 Settings \u2192 Data \u2192 Delete all local data. This permanently wipes conversations, persona memory, streaks, and starred messages on iPhone and pushes a wipe to your paired Apple Watch. Uninstalling Sona also deletes everything on that device. Neither removes what our server or Mixpanel has already received.",
+        a: "Uninstall Sona from your iPhone and your Apple Watch. That permanently deletes the conversations, persona memory, streaks and starred messages stored on each device; there is no single button for it in the app. To delete one conversation, swipe left on it in the iPhone app\u2019s list. To delete the ones on your Watch, open Sona there and choose Settings \u2192 Clear All Chats. None of this removes what our server or Mixpanel has already received.",
       },
     ],
   },
