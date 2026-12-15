@@ -45,7 +45,7 @@ const faqs = [
   },
   {
     q: "Does QuillSign collect analytics?",
-    a: "The current 1.0 build sends no app usage analytics to Mixpanel: its analytics integration is not configured. The action extension, Shortcuts and widget keep small interaction notes locally for the app to read. The included analytics hooks measure feature use, counts, purchase/restore outcomes and technical metadata, not document content, file names, form values, search text or signature images. The Privacy Policy explains the instrumentation and the separate analytics used by this website.",
+    a: "Yes. QuillSign sends usage analytics to Mixpanel with an identifier for your install: which features you use, counts, the type of file you import, purchase and restore outcomes, and technical details such as your device model and app version. The share and Sign with QuillSign extensions, Shortcuts and the widget keep small interaction notes on your device, and the app sends them the next time you open it. Analytics never include document content, file names, form values, search text or signature images. This version has no switch to turn analytics off; to have your analytics deleted, email founder@heywrist.com. The Privacy Policy lists everything the app sends and covers the separate analytics used by this website.",
   },
   {
     q: "How do I restore Pro on a new device?",

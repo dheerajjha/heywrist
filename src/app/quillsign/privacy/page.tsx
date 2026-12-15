@@ -10,7 +10,7 @@ export default function QuillSignPrivacy() {
   return (
     <PolicyLayout appName="QuillSign" slug="quillsign" title="Privacy Policy">
       <p><strong>Effective Date:</strong>{" "}October 23, 2026</p>
-      <p><strong>Last Updated:</strong>{" "}November 13, 2026</p>
+      <p><strong>Last Updated:</strong>{" "}December 15, 2026</p>
 
       <p>
         Hey Wrist (&quot;we,&quot; &quot;us,&quot; or &quot;our&quot;) makes QuillSign, an app for filling in and signing
@@ -28,7 +28,7 @@ export default function QuillSignPrivacy() {
       <p>
         PDFs you import, scan or open in QuillSign, the values you type into their fields, the marks you place, and the
         flattened PDFs you export are stored in QuillSign&apos;s private storage on your device. That storage is shared
-        between the QuillSign app, its &quot;Sign with QuillSign&quot; action and its widget, so that a document you sign from
+        between the QuillSign app, its &quot;Sign with QuillSign&quot; action, its share extension and its widget, so that a document you sign from
         another app can appear in your QuillSign library. The widget reads a local snapshot of recent document titles,
         status and page counts to display them; that snapshot is not analytics and is not uploaded.
       </p>
@@ -81,9 +81,9 @@ export default function QuillSignPrivacy() {
         States. Internal development builds print events locally instead of sending them through this integration.
       </p>
       <p>
-        The &quot;Sign with QuillSign&quot; action, Shortcuts actions and widget record small interaction notes on your device:
+        The &quot;Sign with QuillSign&quot; action, the share extension, Shortcuts actions and widget record small interaction notes on your device:
         event names, timestamps, the feature that produced them and the technical properties listed below. The app reads
-        those notes the next time it becomes active and sends them to Mixpanel. The action extension and widget do not
+        those notes the next time it becomes active and sends them to Mixpanel. The extensions and the widget do not
         contact Mixpanel directly.
       </p>
       <h3>3.2 What the included analytics hooks measure</h3>
@@ -91,7 +91,8 @@ export default function QuillSignPrivacy() {
         Events measure app opens and first-open status; onboarding; import, scan and export outcomes; editor, signature,
         tool and template interactions; library searches; paywall, purchase, trial and restore outcomes; settings;
         notifications; rating prompts; widgets; Shortcuts and action-extension handoffs. Event properties are limited
-        to technical values such as counts, booleans, fixed outcome categories, product identifiers and prices:
+        to technical values such as counts, booleans, outcome categories, product identifiers and prices, and the error
+        text iOS returns when a purchase or restore fails:
       </p>
       <ul>
         <li>
@@ -115,16 +116,17 @@ export default function QuillSignPrivacy() {
         <li>
           Paywall source, display, dismissal and selected plan; unavailable products; purchase, cancellation, trial,
           restore and entitlement outcomes; product identifier, price and currency; credits added and remaining; and
-          purchase/restore outcome reasons. Import failures use fixed reasons, and export failures use error domain and
+          purchase/restore outcome reasons, which can be the error text iOS returned. Import failures use fixed reasons, and export failures use error domain and
           code, not file paths.
         </li>
         <li>
           Date-format and sharing/copy preference changes; deep-link host and source; widget family; Shortcuts/control
           action type; notification permission and trial-reminder scheduling; and rating-prompt display or suppression,
           trigger, reason and success count. Deep-link host is limited to scan, files, doc, paywall, import, settings
-          and library; deep-link source is limited to extension_handoff, shortcuts and action_extension. A missing value
-          is recorded as &quot;none&quot; and any other value as &quot;other&quot;. Imported-file type is limited to pdf, jpg, jpeg, png,
-          heic, tif, tiff, bmp, gif, webp or &quot;other&quot;.
+          and library; deep-link source is limited to extension_handoff, shortcuts, action_extension and share_extension. A
+          missing value is recorded as &quot;none&quot; and any other value as &quot;other&quot;. Imported-file type is limited to a fixed
+          list of PDF, image, Office, iWork, text and web file extensions (for example pdf, jpg, docx, xlsx, pages or txt)
+          or &quot;other&quot;.
         </li>
       </ul>
       <p>
@@ -138,9 +140,10 @@ export default function QuillSignPrivacy() {
         address and may estimate coarse location such as city and country.
       </p>
       <p>
-        The app&apos;s privacy manifest declares device identifiers, product interactions, coarse location and purchase
-        history for analytics, marked as not linked to personal identity and not used for tracking. There is no in-app
-        analytics opt-out switch in this version.
+        QuillSign&apos;s privacy label on the App Store lists device identifiers, product interactions, purchase history,
+        coarse location and diagnostics, used for analytics, as data linked to you, because every event carries an
+        identifier for your install. None of it is used for tracking. There is no in-app analytics opt-out switch in this
+        version; section 7 says how to have your analytics deleted.
       </p>
       <h3>3.3 What is never included in app analytics</h3>
       <p>

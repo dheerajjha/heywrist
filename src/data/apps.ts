@@ -709,7 +709,7 @@ export const LIVE_APPS: readonly LiveApp[] = [
     },
     privacy: [
       "No account, no sign-up and no ads. Your drink history stays on your devices, and Apple Watch syncs with your iPhone directly.",
-      "Quench sends product analytics to Mixpanel. They never include what or how much you drink, your name, weight or biological sex, or any Apple Health data.",
+      "Quench sends product analytics to Mixpanel. They never include what or how much you drink, your name, weight or biological sex, or your Apple Health readings.",
     ],
     links: { privacy: "/watery/privacy", terms: "/watery/terms", support: "/watery/support" },
     theme: themes.quench,

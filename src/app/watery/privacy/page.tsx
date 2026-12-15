@@ -14,11 +14,13 @@ export const metadata: Metadata = {
 // day, not 2174224's device family. Section 6 mirrors that
 // build's Analytics.track call sites, its MetricKit diagnostics and its super
 // properties: if a property is added to or removed from the app, update section
-// 6 (and the App Store privacy details) in the same change.
+// 6 (and the App Store privacy details) in the same change. Section 6, the Health
+// exception and the label paragraph were checked again on 2026-12-15 against 1.0.7
+// (commit c52699e).
 export default function QuenchPrivacy() {
   return (
     <PolicyLayout appName="Quench" slug="watery" title="Privacy Policy">
-      <p><strong>Effective date:</strong> October 21, 2026</p>
+      <p><strong>Effective date:</strong> December 15, 2026</p>
 
       <p>
         Hey Wrist (&quot;we&quot;, &quot;us&quot;) makes Quench: Water &amp; Drink Tracker
@@ -30,15 +32,16 @@ export default function QuenchPrivacy() {
       <ul>
         <li>There is no account and no sign-up, and Quench never asks for your email address.</li>
         <li>
-          Your profile &mdash; name, weight, goal and settings &mdash; and your drink entries stay
-          on your devices. This version of Quench does not sync them through iCloud, and we cannot
+          Your profile &mdash; name, weight and goal &mdash; and your drink entries stay on your
+          devices. This version of Quench does not sync them through iCloud, and we cannot
           read them.
         </li>
         <li>
           Quench sends product analytics to Mixpanel: which features you use, some of your
           settings, purchase steps and crash reports. They never include what or how much you
-          drink, your name, weight, height or biological sex, or any Apple Health data. Section 6
-          lists everything.
+          drink, your name, weight, height or biological sex, or your Apple Health readings.
+          Section 6 lists everything, including one case in which an activity level worked out from
+          Health can be sent.
         </li>
         <li>
           No ads, no advertising identifier (IDFA), and no tracking across other companies&apos;
@@ -83,9 +86,12 @@ export default function QuenchPrivacy() {
         </li>
       </ul>
       <p>
-        Quench reads and writes no other Health data. It never sends Health data to us or to
-        Mixpanel, never uses it for advertising or marketing, and never sells it. What Quench reads
-        goes into your profile, which stays on your devices.
+        Quench reads and writes no other Health data. It never sends your Health readings, such as
+        your steps, workouts or weight, to us or to Mixpanel, never uses them for advertising or
+        marketing, and never sells them. What Quench reads goes into your profile, which stays on
+        your devices, with one exception: if you turn on Auto from Health before you personalise
+        your goal, the activity level it works out (for example, Active) is sent when you finish
+        &quot;Make it mine&quot;.
       </p>
 
       <h2>2. Information stored on your devices</h2>
@@ -177,8 +183,10 @@ export default function QuenchPrivacy() {
       </p>
       <p>
         <strong>With every event:</strong>{" "}a random ID for the current app session, your
-        device&apos;s language and the app&apos;s language, which part of Quench sent it, and
-        whether it is an App Store or test install. The Mixpanel SDK adds device and app details
+        device&apos;s language and the app&apos;s language, which part of Quench sent it, whether it
+        is an App Store or test install, your plan (free, monthly, annual or lifetime), how long ago
+        Quench was installed (as a range, such as 7 to 29 days), whether notifications are allowed,
+        light or dark appearance, and your text size. The Mixpanel SDK adds device and app details
         such as device model, iOS version, screen size, and app version and build, and we record
         when Quench was first and last opened.
       </p>
@@ -231,14 +239,15 @@ export default function QuenchPrivacy() {
       <p>
         <strong>What Quench does not send:</strong> what you drink or how much (drink types,
         amounts or daily totals), the names of your cups, your first name, your weight, height or
-        biological sex, your email address, your location coordinates or the temperature, or any
-        Apple Health data.
+        biological sex, your email address, your location coordinates or the temperature, or your
+        Apple Health readings.
       </p>
       <p>
         <strong>App Store privacy details.</strong>{" "}Quench&apos;s privacy label on the App Store
-        declares Device ID, Product Interaction, Purchase History and Coarse Location, used for
-        analytics, and Crash Data and Performance Data, used for app functionality. None of it is
-        linked to your identity or used to track you, and no health data is collected.
+        declares Device ID, Product Interaction, Purchase History and Performance Data, used for
+        analytics, and Crash Data and Performance Data, used for app functionality, as data linked
+        to you, because it carries an identifier for your device. It also declares Coarse Location,
+        used for the weather-aware goal and not linked to you. None of it is used to track you.
       </p>
       <p>
         <strong>Your choices.</strong> Quench does not currently have a setting to turn analytics
