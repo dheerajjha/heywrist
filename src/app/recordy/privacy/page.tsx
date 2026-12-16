@@ -10,7 +10,7 @@ export default function RecordyPrivacy() {
   return (
     <PolicyLayout appName="Recordy" title="Privacy Policy">
       <p><strong>Effective Date:</strong> April 1, 2026</p>
-      <p><strong>Last Updated:</strong> December 13, 2026</p>
+      <p><strong>Last Updated:</strong> December 16, 2026</p>
 
       <p>
         Hey Wrist (&quot;we,&quot; &quot;us,&quot; or &quot;our&quot;) built Recordy as a premium
@@ -44,7 +44,11 @@ export default function RecordyPrivacy() {
         transcribed. When it does not, or when that attempt cannot complete for
         a retryable reason, Recordy uses Apple&apos;s server-based speech
         recognizer. In that case, Apple may process the audio being transcribed.
-        Long recordings are split on your device into shorter segments before
+        On iOS 26 and later you can turn on <strong>On-device only</strong> in
+        Settings. Recordy then transcribes only with Apple&apos;s speech model on
+        your iPhone and never uses Apple&apos;s server-based recognizer; if the
+        model for a language is not on your iPhone, that recording is not
+        transcribed until the model is downloaded. Long recordings are split on your device into shorter segments before
         recognition; the same on-device and Apple server paths apply to those
         segments. Recordy does not send audio to our servers or AI summary
         service. You can revoke speech recognition permission at any time from
@@ -132,14 +136,14 @@ export default function RecordyPrivacy() {
           come from and may use it to estimate your country, region and city.
           There is no account and we do not send your name, email, phone number,
           folder names, tags, recordings, or transcript text to Mixpanel. You
-          can turn analytics off in Settings with the Share Anonymous Usage Data
-          switch.
+          can turn analytics off in Settings with the Share Usage Data switch
+          (called Share Anonymous Usage Data before Recordy 1.11).
         </li>
         <li>
           <strong>Apple Speech</strong> may receive audio when on-device
           recognition is not supported for the language or cannot complete, and
-          Recordy uses Apple&apos;s server-based speech recognition service
-          (Section 1.2).
+          Recordy uses Apple&apos;s server-based speech recognition service,
+          which never happens while On-device only is on (Section 1.2).
         </li>
         <li>
           <strong>Our AI service</strong> receives the text of a transcription,
