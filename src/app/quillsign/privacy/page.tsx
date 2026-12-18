@@ -10,7 +10,7 @@ export default function QuillSignPrivacy() {
   return (
     <PolicyLayout appName="QuillSign" slug="quillsign" title="Privacy Policy">
       <p><strong>Effective Date:</strong>{" "}October 23, 2026</p>
-      <p><strong>Last Updated:</strong>{" "}December 15, 2026</p>
+      <p><strong>Last Updated:</strong>{" "}December 18, 2026</p>
 
       <p>
         Hey Wrist (&quot;we,&quot; &quot;us,&quot; or &quot;our&quot;) makes QuillSign, an app for filling in and signing
@@ -91,8 +91,8 @@ export default function QuillSignPrivacy() {
         Events measure app opens and first-open status; onboarding; import, scan and export outcomes; editor, signature,
         tool and template interactions; library searches; paywall, purchase, trial and restore outcomes; settings;
         notifications; rating prompts; widgets; Shortcuts and action-extension handoffs. Event properties are limited
-        to technical values such as counts, booleans, outcome categories, product identifiers and prices, and the error
-        text iOS returns when a purchase or restore fails:
+        to technical values such as counts, booleans, outcome categories, product identifiers and prices, and the domain
+        and number of the error when a purchase or restore fails (versions up to 1.0.2 sent the text iOS returned instead):
       </p>
       <ul>
         <li>
@@ -104,8 +104,9 @@ export default function QuillSignPrivacy() {
           page counts, password-unlock success, sample-document use and document-deletion events.
         </li>
         <li>
-          Editor opens; counts of pages, fields and marks; whether a document is signed; signature or initials saved
-          or placed, drawn-versus-typed method and placement category; tool use; template save/insert events; and the
+          Editor opens; counts of pages, fields and marks; whether a document is signed; from version 1.0.3, when the
+          editor closes, how long it was on screen, how many fields were filled and whether the document was exported;
+          signature or initials saved or placed, drawn-versus-typed method and placement category; tool use; template save/insert events; and the
           number of library search results, never the search text.
         </li>
         <li>
@@ -116,7 +117,8 @@ export default function QuillSignPrivacy() {
         <li>
           Paywall source, display, dismissal and selected plan; unavailable products; purchase, cancellation, trial,
           restore and entitlement outcomes; product identifier, price and currency; credits added and remaining; and
-          purchase/restore outcome reasons, which can be the error text iOS returned. Import failures use fixed reasons, and export failures use error domain and
+          why a purchase or restore failed, as a fixed reason with the error&apos;s domain and number (versions up to 1.0.2
+          sent the text iOS returned instead). Import failures use fixed reasons, and export failures use error domain and
           code, not file paths.
         </li>
         <li>
@@ -133,8 +135,8 @@ export default function QuillSignPrivacy() {
         QuillSign stores a stable pseudonymous identifier in its local preferences and sends it to Mixpanel as the
         install&apos;s distinct identifier. It is derived from Apple&apos;s identifier for vendor, or a random UUID if that
         identifier is unavailable. The vendor identifier can be the same for our apps on one device; it is pseudonymous,
-        not a promise of anonymity. Every event also carries a session_id, device_language, app_language, surface,
-        install_env and is_dev super property. The profile carries $first_seen, $last_seen, app_version and build_number.
+        not a promise of anonymity. Every event also carries a session_id, device_language, app_language, surface
+        and install_env super property, and up to version 1.0.2 an is_dev one. The profile carries $first_seen, $last_seen, app_version and build_number.
         First-open events also include install kind, Keychain status, platform and marker-write status. Mixpanel&apos;s
         standard device, operating-system and SDK metadata may accompany events. Mixpanel receives the connection&apos;s IP
         address and may estimate coarse location such as city and country.

@@ -10,7 +10,7 @@ export default function StreakyPrivacy() {
   return (
     <PolicyLayout appName="Streaky" title="Privacy Policy">
       <p><strong>Effective Date:</strong> May 13, 2026</p>
-      <p><strong>Last Updated:</strong> December 13, 2026</p>
+      <p><strong>Last Updated:</strong> December 18, 2026</p>
 
       <p>
         Hey Wrist (&quot;we,&quot; &quot;us,&quot; or &quot;our&quot;) built Streaky as a premium habit
@@ -24,10 +24,13 @@ export default function StreakyPrivacy() {
         streaks, and preferences are stored on your device and synced through
         your private iCloud account, which we cannot read. We use Mixpanel for
         usage analytics, tied to an identifier for your device, so we know which
-        features matter and where to invest engineering effort. Versions of
-        Streaky before 1.7.3 include the name you gave a habit in events about
-        it; 1.7.3 and later send only the name&apos;s length, never the name
-        &mdash; see Section 4. Streaky has no setting to turn analytics off.
+        features matter and where to invest engineering effort. From version
+        1.7.6, Streaky asks once whether you want to share the names, goals
+        and schedules of your habits with us. It is off unless you say yes;
+        until then, events about a habit carry the length of its name, not the
+        name you typed. Versions before 1.7.3 include the name itself &mdash;
+        see Section 4.
+        Apart from that choice, Streaky has no setting to turn analytics off.
         Apple processes any in-app purchases &mdash; we never receive your
         payment information.
       </p>
@@ -103,7 +106,7 @@ export default function StreakyPrivacy() {
         <li>Contacts, photos, calendar, or microphone access</li>
         <li>Apple&apos;s Advertising Identifier (IDFA), and we do not use the App Tracking Transparency framework &mdash; we do not track you across other apps or websites</li>
         <li>Browsing history or usage data outside the app</li>
-        <li>Your completion notes, or the contents of anything you write inside a habit (habit names were an exception before version 1.7.3 &mdash; see Section 4)</li>
+        <li>Your completion notes, or the note or link you add to a habit. A habit&apos;s name is collected only if you choose to share it (version 1.7.6 and later) or if your version is older than 1.7.3 &mdash; see Section 4</li>
       </ul>
 
       <h2>2. Data Stored on Your Device</h2>
@@ -121,7 +124,8 @@ export default function StreakyPrivacy() {
         We do not sell, rent, or trade your data. The only third party that
         receives data from Streaky is Mixpanel, which receives the usage events
         described in Section 4, including events about the habits you create
-        and complete.
+        and complete and, if you choose to share them, the names, goals and
+        schedules of your habits.
       </p>
       <p>
         <strong>Update notices.</strong>{" "}When you open Streaky on iPhone or
@@ -148,20 +152,41 @@ export default function StreakyPrivacy() {
         <li>Display and usage context &mdash; light or dark mode, text size range, whether notifications are allowed, and roughly how long you have used Streaky (in ranges such as 1&ndash;6 days)</li>
         <li>Event names &mdash; e.g. &quot;habit created&quot;, &quot;habit completed&quot;, &quot;settings viewed&quot;, &quot;paywall shown&quot;, &quot;purchase completed&quot;</li>
         <li>Event properties &mdash; habit settings such as type and category (e.g. &quot;positive&quot;, &quot;timed&quot;), schedule, icon and color (an emoji you type is replaced with a placeholder), reminder time, timer length, and whether a habit has a note or a link (never their contents); streak lengths, completion rates, and counts of habits and completions; how long a timer ran; how soon after first opening Streaky you first checked off a habit; which screen, button, template or starter habit an action came from; theme choice and language</li>
-        <li><strong>The length of a habit&apos;s name</strong> &mdash; the number of characters, never the name itself. Versions before 1.7.3 sent the name instead; see below</li>
+        <li><strong>The length of a habit&apos;s name</strong> &mdash; the number of characters. The name itself is sent only if you choose to share it, or by versions before 1.7.3; see below</li>
+        <li><strong>Habit details, only if you choose to share them</strong> (version 1.7.6 and later) &mdash; a habit&apos;s name, type, goal and schedule, sent when you add, edit, check off or delete it. Never for a habit linked to Apple Health; see below</li>
         <li>Shortcuts, notifications, Apple Watch and widgets &mdash; which Streaky shortcut ran, a notification being opened, marked done or snoozed, and habits completed or undone on Apple Watch or in a widget (sent by the iPhone app)</li>
         <li>Purchases &mdash; the paywall being shown, plans tapped, purchases and restores started, completed, pending, cancelled or failed (with the product, whether it was a free trial, and the reason for a failure), billing problems Apple reports, and whether you have Streaky Premium and on which plan</li>
         <li>Diagnostics &mdash; crash, hang and exit reports from Apple&apos;s MetricKit, such as the crash type and code, up to ten stack frames from the thread that crashed (as positions in the code, not data), how long a hang lasted, counts of how the app exited, the app build, iOS version and device type. They contain nothing from your habits</li>
         <li><strong>An approximate location from your IP address.</strong> Like most online services, Mixpanel receives the IP address the data comes from and may use it to estimate your country, region and city</li>
       </ul>
       <p>
-        <strong>About habit names.</strong>{" "}A habit name can be personal, so
-        Streaky 1.7.3 stopped sending it: from that version on, an event about a
-        habit carries only the number of characters in its name. Versions before
-        1.7.3 sent the name you typed, and an install that has not updated yet
-        still does &mdash; so if you are on an earlier version, please treat a
-        habit name as something you have shared with us until you update. You can
-        also rename a habit to something neutral.
+        <strong>Sharing habit details.</strong>{" "}A habit name can be personal,
+        so Streaky now sends it only with your permission. In version 1.7.6 and
+        later, once you have checked off a habit on two different days, a card
+        on the main screen asks whether you want to share the names, goals and
+        schedules of your habits, so that we can suggest better habits and
+        templates. Unless you tap Share, or turn it on later in Settings, an
+        event about a habit carries only the number of characters in its name
+        and, if you added one of our ready-made habits, which one it was. If
+        you do share, events about adding, editing, checking off or deleting a
+        habit also carry its name, type, goal and schedule. They are tied to
+        the same device identifier as your other events, never to your name. A
+        habit that is linked to Apple Health, or that Apple Health has ever
+        completed for you, is never included.
+      </p>
+      <p>
+        You can change your mind at any time under Settings → Help improve
+        Streaky → Share Habit Details. Turning it off stops the sharing at once
+        and discards details that have not been sent yet. It does not remove
+        what was already sent; Section 6 says how to ask us to delete that.
+      </p>
+      <p>
+        <strong>Older versions.</strong>{" "}Versions 1.7.3 to 1.7.5 send only the
+        number of characters in a habit&apos;s name. Versions before 1.7.3 sent
+        the name you typed, and an install that has not updated yet still does
+        &mdash; so if you are on an earlier version, please treat a habit name
+        as something you have shared with us until you update. You can also
+        rename a habit to something neutral.
       </p>
       <p>
         We <strong>never</strong> send your completion notes, a habit&apos;s
@@ -175,7 +200,8 @@ export default function StreakyPrivacy() {
         Streaky does not use Apple&apos;s App Tracking Transparency framework.
       </p>
       <p>
-        Streaky has no setting to turn analytics off. It does{" "}
+        Apart from Share Habit Details, Streaky has no setting to turn
+        analytics off. It does{" "}
         <strong>not</strong> include any advertising SDKs, social media SDKs, or
         a separate crash-reporting service: the crash reports described above go
         to Mixpanel with the other events.
@@ -204,6 +230,7 @@ export default function StreakyPrivacy() {
       <p>You are in full control of your data:</p>
       <ul>
         <li>Delete individual habits or completion history from within the app</li>
+        <li>Stop sharing habit details at any time under Settings → Help improve Streaky</li>
         <li>Revoke HealthKit permissions at any time from iOS Settings</li>
         <li>Disable iCloud sync to keep data local only</li>
         <li>Delete all app data by uninstalling the app</li>
@@ -217,6 +244,13 @@ export default function StreakyPrivacy() {
         Uninstalling does not remove analytics events Streaky has already sent
         to Mixpanel.
       </p>
+      <p>
+        To ask us to delete analytics data, including habit details you shared,
+        email{" "}
+        <a href="mailto:founder@heywrist.com">founder@heywrist.com</a>. Because
+        the data is tied to a device identifier rather than to your name or
+        email, we will need your help to find which data is yours.
+      </p>
 
       <h2>7. Children&apos;s Privacy</h2>
       <p>
@@ -228,8 +262,9 @@ export default function StreakyPrivacy() {
       <p>
         Your habit data is stored on your device and in your personal iCloud
         account &mdash; we do not operate any servers that hold it. The
-        analytics events described in Section 4 are processed by Mixpanel,
-        which may store them on infrastructure outside your country.
+        analytics events described in Section 4, including any habit details
+        you choose to share, are processed by Mixpanel, which may store them
+        on infrastructure outside your country.
         See{" "}
         <a href="https://mixpanel.com/legal/privacy-policy/" target="_blank" rel="noopener noreferrer">
           Mixpanel&apos;s Privacy Policy
