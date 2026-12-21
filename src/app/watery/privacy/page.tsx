@@ -16,11 +16,12 @@ export const metadata: Metadata = {
 // properties: if a property is added to or removed from the app, update section
 // 6 (and the App Store privacy details) in the same change. Section 6, the Health
 // exception and the label paragraph were checked again on 2026-12-15 against 1.0.7
-// (commit c52699e).
+// (commit c52699e), and on 2026-12-21 against 1.0.8 (tag fixes-only-1.0.8, c2aaa0c):
+// from 1.0.8 an activity level read from Apple Health never reaches analytics (f2a6d97).
 export default function QuenchPrivacy() {
   return (
     <PolicyLayout appName="Quench" slug="watery" title="Privacy Policy">
-      <p><strong>Effective date:</strong> December 15, 2026</p>
+      <p><strong>Effective date:</strong> December 21, 2026</p>
 
       <p>
         Hey Wrist (&quot;we&quot;, &quot;us&quot;) makes Quench: Water &amp; Drink Tracker
@@ -40,8 +41,8 @@ export default function QuenchPrivacy() {
           Quench sends product analytics to Mixpanel: which features you use, some of your
           settings, purchase steps and crash reports. They never include what or how much you
           drink, your name, weight, height or biological sex, or your Apple Health readings.
-          Section 6 lists everything, including one case in which an activity level worked out from
-          Health can be sent.
+          Section 6 lists everything. Up to version 1.0.7, an activity level worked out from Health
+          could also be sent in one case; from 1.0.8 it never is (section 1).
         </li>
         <li>
           No ads, no advertising identifier (IDFA), and no tracking across other companies&apos;
@@ -89,9 +90,10 @@ export default function QuenchPrivacy() {
         Quench reads and writes no other Health data. It never sends your Health readings, such as
         your steps, workouts or weight, to us or to Mixpanel, never uses them for advertising or
         marketing, and never sells them. What Quench reads goes into your profile, which stays on
-        your devices, with one exception: if you turn on Auto from Health before you personalise
-        your goal, the activity level it works out (for example, Active) is sent when you finish
-        &quot;Make it mine&quot;.
+        your devices. From version 1.0.8, an activity level worked out from Health is never sent.
+        Versions up to 1.0.7 had one exception: if you turned on Auto from Health before you
+        personalised your goal, the activity level it worked out (for example, Active) was sent
+        when you finished &quot;Make it mine&quot;.
       </p>
 
       <h2>2. Information stored on your devices</h2>
@@ -202,7 +204,7 @@ export default function QuenchPrivacy() {
         </li>
         <li>
           <strong>Setup choices</strong>, when you finish setup: the reason you chose for using
-          Quench, activity level, climate, volume and weight units, reminder settings, wake and
+          Quench, activity level (from version 1.0.8, not when Apple Health worked it out), climate, volume and weight units, reminder settings, wake and
           sleep hours, whether you entered a first name (and how many characters it has, never the
           name itself), and whether setup used Apple Health. Later, when you change your activity
           level, climate, units, wake or sleep hour, or reminder interval, the new value; and
