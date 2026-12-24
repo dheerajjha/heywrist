@@ -10,7 +10,7 @@ export default function QuitwavePrivacy() {
   return (
     <PolicyLayout appName="Quitwave" slug="quitwave" title="Privacy Policy">
       <p><strong>Effective Date:</strong> September 18, 2026</p>
-      <p><strong>Last Updated:</strong> December 15, 2026</p>
+      <p><strong>Last Updated:</strong> December 24, 2026</p>
 
       <p>
         Hey Wrist (&quot;we,&quot; &quot;us,&quot; or &quot;our&quot;) built Quitwave, an app for
@@ -21,8 +21,8 @@ export default function QuitwavePrivacy() {
       <p>
         <strong>In short:</strong> there is no account and no sign-in. Everything you record in
         Quitwave &mdash; your quit details, every craving you log, every slip, and every setting
-        &mdash; is written to the app&apos;s own storage on your iPhone and Apple Watch, and those
-        records are not sent to us or to anyone else. What leaves the device is product analytics
+        &mdash; is written to the app&apos;s own storage on your iPhone and Apple Watch. What leaves
+        the device is product analytics
         and crash reports, sent to Mixpanel with an identifier for your device rather than your
         name: which screens were opened, that a rescue started and finished and how long it ran,
         that a slip was logged, which settings changed, and whether a purchase succeeded. Since
@@ -31,7 +31,7 @@ export default function QuitwavePrivacy() {
         other companies&apos; apps or websites.
       </p>
 
-      <h2>1. What stays on your device</h2>
+      <h2>1. What is stored on your device</h2>
       <p>All of the following is stored locally on your iPhone and Apple Watch, in storage shared with Quitwave&apos;s widgets. The records themselves are never sent to us or to anyone else unless you export or share them yourself; section 2.1 lists the few facts about them that analytics events do include, such as how long a rescue ran:</p>
       <ul>
         <li>What you are quitting, your estimated daily spend, your estimated units per day, your quit date and your free-text &quot;why&quot;</li>
@@ -41,9 +41,9 @@ export default function QuitwavePrivacy() {
       </ul>
       <p>
         Quitwave has no account system, no login, no cloud sync and no iCloud mirror of this data.
-        We cannot read it, and we could not produce a copy of it if you asked us to, because we do
-        not have one. Your iPhone and Apple Watch keep each other up to date through Apple&apos;s
-        WatchConnectivity, which passes through no server of ours.
+        We cannot read what is stored on your device; what we have from the app is the analytics and
+        crash reports described in section 2.1. Your iPhone and Apple Watch keep each other up to
+        date through Apple&apos;s WatchConnectivity, which passes through no server of ours.
       </p>
 
       <h2>2. What leaves your device</h2>
@@ -145,8 +145,8 @@ export default function QuitwavePrivacy() {
         Open Quitwave, go to the Settings tab, scroll to <strong>Your data</strong> and tap{" "}
         <strong>Delete all my data</strong>. That removes the craving log, the quit details and every
         preference from the device, but not the analytics identifier or the install marker described
-        in section 2.1. Deleting the app does the same thing. Because there is no account and no
-        server copy, there is no copy of your log for us to delete on your behalf.
+        in section 2.1. Deleting the app does the same thing. Neither removes analytics and crash
+        reports that were already sent; the next paragraph says how to have them deleted.
       </p>
       <p>
         To have analytics events associated with your install identifier deleted, email{" "}

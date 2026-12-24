@@ -51,9 +51,9 @@ export default function QuitwaveTerms() {
 
       <h2>4. Your data</h2>
       <p>
-        There is no account. What you record stays on your devices, and deleting the app deletes it.
-        See the <a href="/quitwave/privacy">Privacy Policy</a> for the detail, including the
-        analytics and crash reports the app sends.
+        There is no account. What you record is stored on your devices, and deleting the app deletes
+        it from them. See the <a href="/quitwave/privacy">Privacy Policy</a> for the detail,
+        including the analytics and crash reports the app sends.
       </p>
 
       <h2>5. Acceptable use</h2>
