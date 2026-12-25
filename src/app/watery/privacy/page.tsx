@@ -15,13 +15,13 @@ export const metadata: Metadata = {
 // build's Analytics.track call sites, its MetricKit diagnostics and its super
 // properties: if a property is added to or removed from the app, update section
 // 6 (and the App Store privacy details) in the same change. Section 6, the Health
-// exception and the label paragraph were checked again on 2026-12-15 against 1.0.7
+// exception and the analytics details were checked again on 2026-12-15 against 1.0.7
 // (commit c52699e), and on 2026-12-21 against 1.0.8 (tag fixes-only-1.0.8, c2aaa0c):
 // from 1.0.8 an activity level read from Apple Health never reaches analytics (f2a6d97).
 export default function QuenchPrivacy() {
   return (
     <PolicyLayout appName="Quench" slug="watery" title="Privacy Policy">
-      <p><strong>Effective date:</strong> December 21, 2026</p>
+      <p><strong>Effective date:</strong> December 25, 2026</p>
 
       <p>
         Hey Wrist (&quot;we&quot;, &quot;us&quot;) makes Quench: Water &amp; Drink Tracker
@@ -245,11 +245,10 @@ export default function QuenchPrivacy() {
         Apple Health readings.
       </p>
       <p>
-        <strong>App Store privacy details.</strong>{" "}Quench&apos;s privacy label on the App Store
-        declares Device ID, Product Interaction, Purchase History and Performance Data, used for
-        analytics, and Crash Data and Performance Data, used for app functionality, as data linked
-        to you, because it carries an identifier for your device. It also declares Coarse Location,
-        used for the weather-aware goal and not linked to you. None of it is used to track you.
+        <strong>How we use this data.</strong>{" "}Quench uses a device identifier, product interactions,
+        purchase history and performance data for analytics. Crash and performance reports help us
+        fix problems. These events carry an identifier for your device. The weather-aware goal uses
+        coarse location as described above. None of this data is used to track you.
       </p>
       <p>
         <strong>Your choices.</strong> Quench does not currently have a setting to turn analytics

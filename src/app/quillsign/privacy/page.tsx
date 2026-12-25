@@ -10,7 +10,7 @@ export default function QuillSignPrivacy() {
   return (
     <PolicyLayout appName="QuillSign" slug="quillsign" title="Privacy Policy">
       <p><strong>Effective Date:</strong>{" "}October 23, 2026</p>
-      <p><strong>Last Updated:</strong>{" "}December 18, 2026</p>
+      <p><strong>Last Updated:</strong>{" "}December 25, 2026</p>
 
       <p>
         Hey Wrist (&quot;we,&quot; &quot;us,&quot; or &quot;our&quot;) makes QuillSign, an app for filling in and signing
@@ -142,9 +142,9 @@ export default function QuillSignPrivacy() {
         address and may estimate coarse location such as city and country.
       </p>
       <p>
-        QuillSign&apos;s privacy label on the App Store lists device identifiers, product interactions, purchase history,
-        coarse location and diagnostics, used for analytics, as data linked to you, because every event carries an
-        identifier for your install. None of it is used for tracking. There is no in-app analytics opt-out switch in this
+        QuillSign uses device identifiers, product interactions, purchase history and coarse location for analytics.
+        The install identifier lets us group events from the same installation. None of this data is used for tracking.
+        There is no in-app analytics opt-out switch in this
         version; section 7 says how to have your analytics deleted.
       </p>
       <h3>3.3 What is never included in app analytics</h3>
