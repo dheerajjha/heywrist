@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { guidePath, recordyGuides } from "@/data/recordyGuide";
 
 export const metadata: Metadata = {
   title: "Support",
@@ -48,6 +49,17 @@ export default function RecordySupport() {
 
       <h1 className="text-3xl font-bold mb-2">Support</h1>
       <p className="text-slate-400 mb-12">Find answers to common questions or reach out to us directly.</p>
+
+      <section className="mb-12">
+        <h2 className="mb-4 text-xl font-semibold">Transcribe an existing recording</h2>
+        <ul className="space-y-3">
+          {recordyGuides.map(({ lang, title }) => (
+            <li key={lang}>
+              <Link lang={lang} hrefLang={lang} href={guidePath(lang)} className="text-red-300 hover:underline">{title}</Link>
+            </li>
+          ))}
+        </ul>
+      </section>
 
       <section className="mb-16">
         <h2 className="text-xl font-semibold mb-8">Frequently Asked Questions</h2>
