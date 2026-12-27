@@ -222,13 +222,19 @@ export const LIVE_APPS: readonly LiveApp[] = [
         title: "From wrist to phone",
         body: "Start a chat on Apple Watch and pick it up on your iPhone.",
       },
-      { icon: Languages, title: "13 languages", body: "Use Sona in 13 languages." },
+      { icon: Languages, title: "Your language", body: "Choose your language in Sona on iPhone and use it on your Watch too." },
     ],
     plans: {
-      free: ["20 messages a day", "All eight experts", "Voice and web search", "The standard themes"],
+      free: [
+        "From 1.12, new users get 5 answered questions a day across iPhone and Apple Watch. Earlier users keep 20.",
+        "One photo question a day and one free AI image",
+        "All eight experts and your own characters",
+        "Voice and web search",
+        "The standard themes",
+      ],
       proName: "Sona Pro",
-      pro: ["Unlimited messages", "Unlimited photo questions", "Premium themes"],
-      purchase: "A monthly or yearly subscription, or a one-time lifetime purchase.",
+      pro: ["Unlimited questions", "Unlimited photo questions and AI images", "Premium themes"],
+      purchase: "Monthly or yearly on iPhone and Apple Watch. A one-time lifetime purchase is also available on iPhone.",
     },
     privacy: [
       "No account and no sign-up. Sona never asks for your name or email.",
