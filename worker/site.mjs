@@ -1,4 +1,4 @@
-import pagePaths from '../out/pages.json';
+import pagePaths from '../out/pages.json' with { type: 'json' };
 
 const pages = new Set(pagePaths);
 const vercel = 'https://heywrist-ruby.vercel.app';
@@ -16,7 +16,7 @@ function redirect(request, location, status = 308, https = true) {
   if (status === 308) headers.set('refresh', `0;url=${location}`);
   const body = html
     ? `<!doctype html>\n<!-- https://vercel.app -->\n<h1>Redirecting (${status})</h1>\nThe document has moved\n<a href="${encodeURI(location).replaceAll('&', '&amp;')}">here</a>\n`
-    : 'Redirecting...\n';
+    : https ? 'Redirecting...\n' : 'Redirecting...';
   return new Response(request.method === 'HEAD' ? null : body, { status, headers });
 }
 
@@ -142,20 +142,43 @@ async function serve(request, env, ctx, url) {
   return new Response(result.body, { status, headers });
 }
 
+async function route(request, env, ctx) {
+  const url = new URL(request.url);
+  const { hostname, pathname, search } = url;
+  const www = hostname === 'www.heywrist.com' ||
+    (hostname.endsWith('.workers.dev') && request.headers.get('x-heywrist-preview-www') === '1');
+  if (url.protocol === 'http:') return redirect(request, `https://${hostname}${pathname}${search}`, 308, false);
+  if (www) return redirect(request, `https://heywrist.com${pathname}${search}`);
+
+  // Match next.config.ts ordering: normalize, redirect, then rewrite before files.
+  const query = search.replaceAll('+', '%20');
+  if (pathname.includes('//')) return redirect(request, pathname.replace(/\/{2,}/g, '/') + query);
+  if (pathname.length > 1 && pathname.endsWith('/')) return redirect(request, pathname.slice(0, -1) + query);
+  if (/^\/quench(?:\/|$)/i.test(pathname)) return redirect(request, '/watery/' + pathname.slice(8) + query, 307);
+  const app = /^([a-z0-9]+)\.heywrist\.com$/.exec(hostname)?.[1];
+  if (app && pages.has('/' + app)) {
+    const prefix = '/' + app;
+    const lower = pathname.toLowerCase();
+    if (lower === prefix || lower.startsWith(prefix + '/')) {
+      return redirect(request, (pathname.slice(prefix.length) || '/') + query);
+    }
+    if (!/^\/(?:api(?:\/|$)|_next|_vercel|icons\/|favicon\.ico$)/i.test(pathname)) {
+      url.pathname = prefix + (pathname === '/' ? '' : pathname);
+    }
+  }
+  if (!['GET', 'HEAD'].includes(request.method)) return upstream(request, url);
+  if (pathname === '/api/waitlist') {
+    return new Response(null, { status: 405, headers: {
+      'cache-control': revalidate, 'strict-transport-security': hsts, 'x-matched-path': pathname,
+    } });
+  }
+  return serve(request, env, ctx, url);
+}
+
 export default {
   async fetch(request, env, ctx) {
-    const url = new URL(request.url);
-    const { hostname, pathname, search } = url;
-    const www = hostname === 'www.heywrist.com' ||
-      (hostname.endsWith('.workers.dev') && request.headers.get('x-heywrist-preview-www') === '1');
-    if (url.protocol === 'http:') return redirect(request, `https://${www ? 'www.' : ''}heywrist.com${pathname}${search}`, 308, false);
-    if (www) return redirect(request, `https://heywrist.com${pathname}${search}`);
-    if (env.ORIGIN === 'vercel' || pathname === '/api/waitlist' || !['GET', 'HEAD'].includes(request.method)) {
-      return upstream(request, url);
-    }
-    const query = search.replaceAll('+', '%20');
-    if (pathname.length > 1 && pathname.endsWith('/')) return redirect(request, pathname.slice(0, -1) + query);
-    if (/^\/quench(?:\/|$)/i.test(pathname)) return redirect(request, '/watery/' + pathname.slice(8) + query, 307);
-    return serve(request, env, ctx, url);
+    const response = await route(request, env, ctx);
+    response.headers.set('x-heywrist-site', 'static');
+    return response;
   },
 };

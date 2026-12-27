@@ -12,7 +12,13 @@ export default function TypeRosterPrivacy() {
     <p>You can turn off a set, clear manual activation, remove an imported font reference, delete a project, or replace your preview text. Removing a font from the library leaves the original file in place. Local backups you or macOS manage are separate.</p>
     <h2>Support, purchases and this website</h2>
     <p>If you choose to email support, Hey Wrist receives the email address and information you send and uses them to answer your request. Apple handles App Store purchases under its own privacy policy. TypeRoster does not receive your payment card details.</p>
-    <p>Opening a Help link takes you to this website in your browser. Unlike the Mac app, heywrist.com uses website analytics: page paths, visit times, IP addresses and associated approximate location, referrer and browser information may be processed, including by our hosting and analytics provider, Vercel. The website does not receive the fonts or preview text from the app.</p>
+    <p>Opening a Help link takes you to this website in your browser.{" "}
+      {process.env.HEYWRIST_STATIC === "1" ? (
+        <>Cloudflare hosts these pages and may process your IP address, browser information, the page you request and the referring page to deliver and protect the site. For website analytics, we store daily page request totals by path, without cookies or visitor identifiers.</>
+      ) : (
+        <>Unlike the Mac app, heywrist.com uses website analytics: page paths, visit times, IP addresses and associated approximate location, referrer and browser information may be processed, including by our hosting and analytics provider, Vercel.</>
+      )}{" "}
+      The website does not receive the fonts or preview text from the app.</p>
     <p>For privacy questions or requests about support correspondence, contact <a href="mailto:founder@heywrist.com?subject=TypeRoster%20privacy">founder@heywrist.com</a>.</p>
   </PolicyLayout>;
 }

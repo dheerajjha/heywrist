@@ -10,7 +10,7 @@ export default function QuillSignPrivacy() {
   return (
     <PolicyLayout appName="QuillSign" slug="quillsign" title="Privacy Policy">
       <p><strong>Effective Date:</strong>{" "}October 23, 2026</p>
-      <p><strong>Last Updated:</strong>{" "}December 25, 2026</p>
+      <p><strong>Last Updated:</strong>{" "}{process.env.HEYWRIST_STATIC === "1" ? "December 28, 2026" : "December 25, 2026"}</p>
 
       <p>
         Hey Wrist (&quot;we,&quot; &quot;us,&quot; or &quot;our&quot;) makes QuillSign, an app for filling in and signing
@@ -205,9 +205,13 @@ export default function QuillSignPrivacy() {
         Please describe the issue without sending private documents, signatures or form values.
       </p>
       <p>
-        Visiting heywrist.com is separate from using the app. This site records page paths, visit counts and timestamps,
-        IP addresses, country/region/city estimates, browser information and referring pages, and uses Vercel Analytics
-        and Speed Insights for website usage and performance. Opening a policy or support link does not send your
+        Visiting heywrist.com is separate from using the app.{" "}
+        {process.env.HEYWRIST_STATIC === "1" ? (
+          <>Cloudflare hosts these pages and may process your IP address, browser information, the page you request and the referring page to deliver and protect the site. For website analytics, we store daily page request totals by path, without cookies or visitor identifiers.</>
+        ) : (
+          <>This site records page paths, visit counts and timestamps, IP addresses, country/region/city estimates, browser information and referring pages, and uses Vercel Analytics and Speed Insights for website usage and performance.</>
+        )}{" "}
+        Opening a policy or support link does not send your
         QuillSign documents, file names, signatures or form values to the website.
       </p>
 

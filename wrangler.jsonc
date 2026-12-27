@@ -5,7 +5,21 @@
   "compatibility_date": "2026-09-15",
   "workers_dev": true,
   "preview_urls": false,
-  "vars": { "ORIGIN": "static" },
+  "routes": [
+    { "pattern": "heywrist.com/*", "zone_name": "heywrist.com" },
+    { "pattern": "www.heywrist.com/*", "zone_name": "heywrist.com" },
+    { "pattern": "autosleepy.heywrist.com/*", "zone_name": "heywrist.com" },
+    { "pattern": "chatty.heywrist.com/*", "zone_name": "heywrist.com" },
+    { "pattern": "chronofit.heywrist.com/*", "zone_name": "heywrist.com" },
+    { "pattern": "lumina.heywrist.com/*", "zone_name": "heywrist.com" },
+    { "pattern": "notes.heywrist.com/*", "zone_name": "heywrist.com" },
+    { "pattern": "pdf.heywrist.com/*", "zone_name": "heywrist.com" },
+    { "pattern": "recordy.heywrist.com/*", "zone_name": "heywrist.com" },
+    { "pattern": "screenaway.heywrist.com/*", "zone_name": "heywrist.com" },
+    { "pattern": "streaky.heywrist.com/*", "zone_name": "heywrist.com" },
+    { "pattern": "structured.heywrist.com/*", "zone_name": "heywrist.com" },
+    { "pattern": "watery.heywrist.com/*", "zone_name": "heywrist.com" }
+  ],
   "observability": { "enabled": false },
   "assets": {
     "directory": "./out/assets",
