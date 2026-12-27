@@ -1,6 +1,6 @@
 /* eslint-disable @next/next/no-img-element -- plain <img> keeps every image a
    static file; next/image would add request-time optimization on Vercel. */
-import Link from "next/link";
+import Link from "@/app/components/DocumentLink";
 import { isExternal, requiresText, type LiveApp } from "@/data/apps";
 import { appJsonLd } from "@/lib/seo";
 import AppStoreBadge from "./AppStoreBadge";

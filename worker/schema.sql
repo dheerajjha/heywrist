@@ -1,0 +1,6 @@
+CREATE TABLE IF NOT EXISTS page_counts (
+  day TEXT NOT NULL,
+  path TEXT NOT NULL,
+  views INTEGER NOT NULL,
+  PRIMARY KEY (day, path)
+) WITHOUT ROWID;

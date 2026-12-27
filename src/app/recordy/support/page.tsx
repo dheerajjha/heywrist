@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import Link from "@/app/components/DocumentLink";
 import { guidePath, recordyGuides } from "@/data/recordyGuide";
 
 export const metadata: Metadata = {

@@ -1,4 +1,6 @@
 @import "tailwindcss";
+@source not "../../worker";
+@source not "../../scripts/static-assets.mjs";
 @plugin "@tailwindcss/typography";
 
 /* The site is dark in both color schemes. Pages draw their own dark

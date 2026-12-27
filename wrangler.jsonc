@@ -1,0 +1,21 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "heywrist-site",
+  "main": "worker/site.mjs",
+  "compatibility_date": "2026-09-15",
+  "workers_dev": true,
+  "preview_urls": false,
+  "vars": { "ORIGIN": "static" },
+  "observability": { "enabled": false },
+  "assets": {
+    "directory": "./out/assets",
+    "binding": "ASSETS",
+    "html_handling": "none",
+    "run_worker_first": true
+  },
+  "d1_databases": [{
+    "binding": "COUNTS",
+    "database_name": "heywrist-page-counts",
+    "database_id": "7e1acfa5-05e1-4b90-a240-1e22dff681f0"
+  }]
+}

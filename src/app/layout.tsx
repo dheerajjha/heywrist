@@ -43,8 +43,7 @@ export default function RootLayout({
     <html lang="en" className={`${geistSans.variable} h-full antialiased`}>
       <body className="min-h-full flex flex-col bg-white text-gray-900">
         {children}
-        <SpeedInsights />
-        <Analytics />
+        {process.env.HEYWRIST_STATIC !== "1" && <><SpeedInsights /><Analytics /></>}
       </body>
     </html>
   );

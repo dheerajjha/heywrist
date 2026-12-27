@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import Link from "@/app/components/DocumentLink";
 
 export const metadata: Metadata = {
   title: "Sona - Support",

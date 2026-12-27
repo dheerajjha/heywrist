@@ -3,7 +3,7 @@
 // link to them, but their layouts mark every page noindex (see retiredMetadata)
 // and the landing page says plainly that the app is not available.
 import type { Metadata } from "next";
-import Link from "next/link";
+import Link from "@/app/components/DocumentLink";
 import { SITE_URL } from "@/data/site";
 
 export function retiredMetadata(name: string): Metadata {
