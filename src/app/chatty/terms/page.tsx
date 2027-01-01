@@ -10,7 +10,7 @@ export default function SonaTerms() {
   return (
     <PolicyLayout appName="Sona" slug="chatty" title="Terms & Conditions">
       <p><strong>Effective Date:</strong> May 1, 2026</p>
-      <p><strong>Last Updated:</strong> December 13, 2026</p>
+      <p><strong>Last Updated:</strong> January 2, 2027</p>
 
       <p>
         These Terms &amp; Conditions (&quot;Terms&quot;) govern your use of
@@ -70,17 +70,15 @@ export default function SonaTerms() {
       <h2>5. Sona Pro &mdash; Subscriptions and Lifetime Purchase</h2>
       <p>
         Sona offers an optional <strong>Sona Pro</strong> upgrade that
-        unlocks unlimited messages, six additional AI personas (Muse,
-        DevBot, FitCoach, ChefAI, Lingua, and Calm — the Sona and
-        Tutor personas remain free), image-vision input, four premium
+        unlocks unlimited questions, photo questions and AI images, four premium
         themes (Glass, Neo-Pop, Sunset, Ocean), and other features
         described on the in-app upgrade screen. Web grounding and
         voice-only conversations are available to all users at no
         additional cost. Sona Pro is offered in three forms:
       </p>
       <ul>
-        <li><strong>Sona Pro Monthly</strong> &mdash; auto-renewing subscription billed monthly. New subscribers receive a 3-day free trial.</li>
-        <li><strong>Sona Pro Yearly</strong> &mdash; auto-renewing subscription billed annually. New subscribers receive a 7-day free trial.</li>
+        <li><strong>Sona Pro Monthly</strong> &mdash; auto-renewing subscription billed monthly. Eligible subscribers receive a 3-day free trial.</li>
+        <li><strong>Sona Pro Yearly</strong> &mdash; auto-renewing subscription billed annually. Eligible subscribers receive a 7-day free trial.</li>
         <li><strong>Sona Pro Lifetime</strong> &mdash; one-time non-consumable purchase that grants Sona Pro for the lifetime of the App.</li>
       </ul>
       <p>
@@ -169,13 +167,13 @@ export default function SonaTerms() {
         Sona offers a free tier with the following limits:
       </p>
       <ul>
-        <li>20 AI messages per 24-hour rolling period.</li>
-        <li>Access to the Sona and Tutor personas (the remaining six personas require Sona Pro).</li>
+        <li>From 1.12, new users get 5 answered questions a day across iPhone and Apple Watch. Earlier users keep 20. Only completed answers count.</li>
+        <li>Access to all eight personas and your own characters.</li>
         <li>Access to the Light, Dark, and Paper themes (the four premium themes require Sona Pro).</li>
-        <li>No image-vision input.</li>
+        <li>One photo question a day on iPhone and one free AI image in Image Studio.</li>
       </ul>
       <p>
-        Limits reset every 24 hours. Limits may be adjusted in future
+        The daily question allowance resets at local midnight. Limits may be adjusted in future
         versions of the App; we will not retroactively reduce features
         already paid for.
       </p>

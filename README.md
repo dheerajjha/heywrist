@@ -4,7 +4,7 @@ Next.js 16 app pages, support, terms and privacy policies. Use Node 22.12+ and `
 
 ## Deployment
 
-**28 December 2026: routes staged, public DNS still on Vercel.** Check DNS and the `x-heywrist-site: static` response header on each hostname before assuming a cutover. A Git push can still update the Vercel origin. Hold pushes until the pending Sona copy is cleared.
+**2 January 2027: Cloudflare Worker `heywrist-site` serves heywrist.com, www and 11 app subdomains.** Publish with `npm run deploy` or use `npm run deploy:built` after checking the build below. Pushing to GitHub can update the Vercel fallback, but does not publish these pages.
 
 1. Run `npm run lint`, `npm run build:worker`, `npm run check:routing` and `npm run check:worker`. The build packages public files, prerendered documents, Next data and browser assets under `out/assets`. Keep `next.config.ts`, `worker/site.mjs` and the explicit host routes in `wrangler.jsonc` consistent. The static build uses Cloudflare-specific website disclosures on QuillSign and TypeRoster.
 2. With Wrangler signed in to the site account, `npm run deploy:built` publishes the checked `out/` with the current Worker and routes. `npm run deploy` rebuilds first. Both update [workers.dev](https://heywrist-site.ball-breaker.workers.dev/) and every proxied hostname immediately. A Git push never deploys the Worker.

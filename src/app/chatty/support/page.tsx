@@ -27,7 +27,7 @@ const sections: Section[] = [
       },
       {
         q: "How do I attach an image?",
-        a: "On iPhone, tap the camera/photo icon in the composer to take a photo or pick one from your library. The image is sent along with your message so the AI can describe or reason about it. Image attachment is a Sona Pro feature. The Apple Watch does not currently support image attachment.",
+        a: "On iPhone, tap the camera/photo icon in the composer to take a photo or pick one from your library. The image is sent along with your message so the AI can answer your question. You can ask one photo question a day for free. Apple Watch does not support image attachment.",
       },
     ],
   },
@@ -47,8 +47,8 @@ const sections: Section[] = [
         a: "Open Settings in the Sona Watch app and pick your preferred default persona. New conversations started from the Watch will use that persona automatically. The default persona on iPhone is always Sona; you choose a persona each time you start a new chat.",
       },
       {
-        q: "Why are some personas locked?",
-        a: "Six of the eight personas (Muse, DevBot, FitCoach, ChefAI, Lingua, Calm) require Sona Pro. Sona and Tutor are free for everyone. Pro users get unlimited access to all eight. Tap a locked persona to see the upgrade screen.",
+        q: "Which personas can I use for free?",
+        a: "All eight, plus your own characters. They share the same daily question allowance.",
       },
     ],
   },
@@ -57,11 +57,15 @@ const sections: Section[] = [
     faqs: [
       {
         q: "What does Sona Pro include?",
-        a: "Sona Pro unlocks unlimited messages (the free tier is limited to 20 per 24 hours), six additional personas (Muse, DevBot, FitCoach, ChefAI, Lingua, Calm — Sona and Tutor are free), image vision (attach photos), and four premium themes (Glass, Neo-Pop, Sunset, Ocean). Web grounding and voice-only conversations are free for everyone.",
+        a: "Sona Pro includes unlimited questions, photo questions and AI images, plus premium themes. Voice and web search are free for everyone.",
+      },
+      {
+        q: "How many questions can I ask for free?",
+        a: "From 1.12, new users get 5 answered questions a day across iPhone and Apple Watch. Earlier users keep 20. Only completed answers count. Your allowance resets at local midnight. You can also create one AI image for free in Image Studio.",
       },
       {
         q: "How much does Sona Pro cost?",
-        a: "Sona Pro is offered as a Monthly subscription (with a 3-day free trial), a Yearly subscription (with a 7-day free trial), or a one-time Lifetime purchase. The exact price in your local currency is shown on the in-app upgrade screen and on the App Store product page before you commit to anything.",
+        a: "Choose Monthly or Yearly on iPhone or Apple Watch, or buy Lifetime once on iPhone. Apple shows your local price and any trial you qualify for before you confirm.",
       },
       {
         q: "How do I subscribe?",
@@ -81,7 +85,7 @@ const sections: Section[] = [
       },
       {
         q: "Does Sona Pro work on my Apple Watch?",
-        a: "Yes. When your iPhone is paired and nearby, your Pro entitlement automatically syncs to the Watch through Apple\u2019s WatchConnectivity framework. The Watch unlocks unlimited messages and all personas at the same time as iPhone. You can also subscribe on the Watch: open Settings in Sona on the Watch, or tap a Pro feature, and pick Sona Pro Monthly or Yearly. Apple processes the payment. Sona Pro Lifetime is sold on iPhone.",
+        a: "Yes. Sona Pro gives you unlimited questions on both devices. You can also subscribe on the Watch: open Settings in Sona on the Watch, or tap a Pro feature, and pick Sona Pro Monthly or Yearly. Apple processes the payment. Sona Pro Lifetime is sold on iPhone.",
       },
       {
         q: "Is Sona Pro Family Shared?",
@@ -119,7 +123,7 @@ const sections: Section[] = [
       },
       {
         q: "My Apple Watch shows \u201cDaily limit reached\u201d but my iPhone still works.",
-        a: "The free-tier message counter is tracked separately on each device until the iPhone syncs your Pro entitlement to the Watch. Open Sona on iPhone once with the Watch nearby \u2014 the entitlement and counter will sync within a few seconds. If you have Sona Pro, sending should be unlimited on both devices.",
+        a: "Your iPhone and Watch share one daily allowance from version 1.12. The counts can differ while the devices are disconnected. Update Sona on both devices and open it with your Watch near your iPhone so they can sync. If you have Pro, questions are unlimited on both devices.",
       },
       {
         q: "I can\u2019t hear AI responses spoken aloud.",
